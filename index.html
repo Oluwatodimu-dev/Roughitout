@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rough It Out – the calculator for real-life numbers</title>
+<meta name="description" content="Casio-style scientific calculator, 39 solvers (loan, PAYE, matrices, statistics, graphing), offline photo scanning and AI help. Works offline. No sign-up.">
+<meta name="theme-color" content="#0f1013" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f4f6" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="{{SITE_URL}}/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Rough It Out">
+<meta property="og:title" content="Rough It Out – the calculator for real-life numbers">
+<meta property="og:description" content="Casio-style scientific calculator, 39 solvers, offline photo scanning and AI help. Works offline.">
+<meta property="og:url" content="{{SITE_URL}}/"><meta property="og:image" content="{{SITE_URL}}/icons/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Rough It Out">
+    <picture><source media="(prefers-color-scheme: light)" srcset="brand/lockup-on-light.png"><img src="brand/lockup-on-dark.png" alt="Rough It Out" width="183" height="48"></picture>
+  </a>
+  <nav class="tabs" id="tabs" aria-label="Main"></nav>
+  <div class="top-actions">
+    <button id="install" class="pill install" data-i18n="Install app" hidden>Install app</button>
+    <button id="settingsBtn" class="iconbtn" data-i18n-title="Settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+  </div>
+</header>
+<h1 class="sr">Rough It Out</h1>
+<main class="app">
+  <section id="calc" class="panel calc" aria-label="Calculator">
+    <div class="display">
+      <div class="badges" id="badges"></div>
+      <div class="expr" id="expr"></div>
+      <div class="result" id="result">0</div>
+    </div>
+    <div class="row" id="settings"><button data-k="angle" id="angle" data-i18n-title="Angle unit: degrees, radians, gradians" title="Angle unit: degrees, radians, gradians">DEG</button><button data-k="disp" id="disp" data-i18n-title="Display format" title="Display format">NORM</button><button data-k="sd" aria-pressed="false" data-i18n-title="Show as fraction" title="Show as fraction">S⇔D</button><button data-k="dms" aria-pressed="false" data-i18n-title="Show as degrees, minutes, seconds" title="Show as degrees, minutes, seconds">°′″</button><button data-k="copy" data-i18n="Copy">Copy</button></div>
+    <div class="pages" id="pages" role="group" aria-label="Key pages"></div>
+    <div class="pad" id="pad"></div>
+    <div class="capt" id="pageinfo"></div>
+    <ol class="history" id="history" hidden></ol>
+  </section>
+  <section id="tool" class="panel tool" aria-label="Solvers" hidden></section>
+</main>
+<footer class="foot">
+  <p><span data-i18n="Built by">Built by</span> <b>Deevah Dev</b> · <span id="ver">Rough It Out</span></p>
+  <p data-i18n="Results are estimates for information only. Not financial, tax, legal or medical advice.">Results are estimates for information only. Not financial, tax, legal or medical advice.</p>
+  <p><a href="legal/privacy.html" data-i18n="Privacy">Privacy</a> · <a href="legal/terms.html" data-i18n="Terms">Terms</a> · <span data-i18n="Your history stays on this device unless you turn on sync.">Your history stays on this device unless you turn on sync.</span></p>
+</footer>
+<noscript><p class="foot">Rough It Out needs JavaScript to run.</p></noscript>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="announce" class="sr" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+<script src="engine.js"></script>
+<script src="tools.js"></script>
+<script src="tools2.js"></script>
+<script src="sync.js"></script>
+<script src="ask.js"></script>
+<script src="settings.js"></script>
+<script src="scan.js"></script>
+<script src="scanui.js"></script>
+<script src="calculator.js"></script>
+</body>
+</html>

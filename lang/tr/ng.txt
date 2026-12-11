@@ -1,0 +1,120 @@
+13|Game da mu|Nípa wa|Maka anyị|About
+14|Ƙara haraji, cire haraji ko yi ragi.|Fi owó-orí kún, yọ owó-orí kúrò tàbí ṣe ẹ̀dínwó.|Tinye ụtụ isi, wepụ ụtụ isi ma ọ bụ mee mbelata.|Add tax, comot tax or do discount.
+18|Adadi|Iye|Ọnụọgụ|Amount
+20|Adadi ba tare da haraji ba|Iye láìsí owó-orí|Ọnụọgụ na-enweghị ụtụ isi|Amount wey no get tax
+24|Naúrar kusurwa: digiri, radian, gradian|Ẹyọ igun: ìwọ̀n, radian, gradian|Nkeji akuku: ogo, radian, gradian|Angle unit: degree, radian, gradian
+31|BMI da lafiyayyen nauyi|BMI àti ìwúwo tó dára|BMI na ibu ahụike|BMI and good body weight
+35|Jimillar lissafin|Àpapọ̀ owó ìsanwó|Ngụkọta akwụkwọ ụgwọ|Total bill
+46|Kalkuleta|Ẹ̀rọ ìṣírò|Kalkuleta|Calculator
+51|Kwararar kuɗi: NPV da IRR|Ìṣàn owó: NPV àti IRR|Ntụgharị ego: NPV na IRR|Cash flow: NPV and IRR
+54|Rukunoni|Àwọn ẹ̀ka|Ụdị dị iche iche|Categories
+61|Lambobi masu haɗaka|Àwọn nọ́ńbà oníṣọpọ̀|Ọnụọgụ jikọtara ọnụ|Complex numbers
+68|An kwafi|A ti dà kọ|E detuola|E don copy
+69|Kwafi|Dà kọ|Detuo|Copy
+70|Kwafi amsa|Dà ìdáhùn kọ|Detuo azịza|Copy answer
+71|Kwafi sakamako|Dà àbájáde kọ|Detuo nsonaazụ|Copy result
+79|Mai canja kuɗi|Olùyípadà owó|Onye na-agbanwe ego|Money exchange
+80|Rayuwar yau da kullum|Ìgbésí ayé ojoojúmọ́|Ndụ kwa ụbọchị|Everyday life
+85|Kwanaki tsakanin kwanuka|Ọjọ́ láàrin àwọn ọjọ́|Ụbọchị n'etiti ụbọchị abụọ|Days between dates
+95|Rage darajar kadara|Ìdínkù iye dúkìá|Mbelata uru ihe|Wetin value dey drop
+105|Rufe|Ti|Mechie|Close
+128|Shigar da lamba mai inganci tukuna|Kọ nọ́ńbà tó tọ́ ná|Tinye ọnụọgụ ziri ezi buru ụzọ|Put correct number first
+136|Ma'auni|Àwọn ìdogba|Ihe nhatanha|Equations
+137|Share komai a wannan na'ura|Pa gbogbo nǹkan rẹ́ lórí ẹ̀rọ yìí|Hichapụ ihe niile n'ngwa a|Clear everything for dis phone
+148|Fitar|Gbé jáde|Wepụ|Export
+164|Kyauta|Ọ̀fẹ́|N'efu|Free
+176|Mai zana zane-zane|Olùyàwòrán gírááfù|Onye na-ese eserese|Graph drawer
+183|Tarihi|Ìtàn|Akụkọ|History
+186|Ina da maɓalli tuni|Mo ti ní kọ́kọ́rọ́ tẹ́lẹ̀|Enweelarị m igodo|I don get key already
+187|Na adana maɓallin dawowata|Mo ti fi kọ́kọ́rọ́ ìgbàpadà mi pamọ́|Echekwara m igodo mgbake m|I don save my recovery key
+189|Shigo da|Mú wọlé|Bubata|Import
+190|An shigo da|A ti mú wọlé|E bubatala|E don import
+194|Sanya manhaja|Fi àpù sí|Wụnye ngwa|Install di app
+203|Girman jari|Ìdàgbàsókè ìdókòwò|Uto ndọtụ ego|How investment dey grow
+207|Harshe|Èdè|Asụsụ|Language
+208|Daidaitawa ta ƙarshe|Ìṣọ̀kan tó kẹ́yìn|Nsinkọrọ ikpeazụ|Last sync
+215|Haɗa wannan na'ura|So ẹ̀rọ yìí pọ̀|Jikọọ ngwa a|Join dis phone
+219|Adadin rance|Iye awin|Ọnụọgụ ego e gbazinyere|Loan amount
+220|Biyan rance|Sísan awin|Ịkwụghachi ego e gbazinyere|Loan payback
+221|Jadawalin rance (shekara-shekara)|Àtòjọ awin (ọdọọdún)|Nhazi ego e gbazinyere (afọ ọ bụla)|Loan plan (every year)
+223|Babba|Àkọ́kọ́|Isi|Main
+231|Matrix|Matrix|Matrix|Matrix
+232|Matrix da vector|Matrix àti vector|Matrix na vector|Matrix and vector
+249|Kuɗi da kasuwanci|Owó àti iṣẹ́ òwò|Ego na azụmahịa|Money and business
+251|Albashin wata (kafin cirewa)|Owó-oṣù oṣooṣù (kí a tó yọ nǹkan)|Ụgwọ ọnwa (tupu e wepụ)|Monthly salary (before dem comot anything)
+252|Biyan wata-wata|Sísan oṣooṣù|Ịkwụ ụgwọ kwa ọnwa|Monthly pay
+259|Babu wani abu da ya dace da bincikenka. Gwada Tambayi AI.|Kò sí èyí tó bá ìwádìí rẹ mu. Gbìyànjú Béèrè AI.|Ọ dịghị ihe dabara nchọcha gị. Nwaa Jụọ AI.|Notin match wetin you search. Try Ask AI.
+268|Tushen lambobi|Ìpìlẹ̀ nọ́ńbà|Ntọala ọnụọgụ|Number bases
+271|Lambobi da kusurwa|Nọ́ńbà àti igun|Ọnụọgụ na akuku|Numbers and angle
+279|PAYE / wata|PAYE / oṣù|PAYE / ọnwa|PAYE / month
+280|PAYE / shekara|PAYE / ọdún|PAYE / afọ|PAYE / year
+282|Fansho / wata|Owó ìfẹ̀yìntì / oṣù|Ụgwọ ezumike nka / ọnwa|Pension / month
+283|Mutane|Ènìyàn|Ndị mmadụ|People
+284|Canjin kashi|Ìyípadà ìdá|Mgbanwe pasent|Percentage change
+292|Polar zuwa rectangular|Polar sí rectangular|Polar gaa rectangular|Polar to rectangular
+293|Lissafin polynomial|Ìdogba polynomial|Nhatanha polynomial|Polynomial equation
+306|Abubuwan farko da cikakkun lambobi|Àwọn ohun àkọ́kọ́ àti odidi nọ́ńbà|Ihe mbụ na ọnụọgụ zuru ezu|Prime factors and whole numbers
+308|Sirri|Àṣírí|Nzuzo|Privacy
+313|Riba da matsayin daidaito|Èrè àti ibi tí owó ń dọ́gba|Uru na ebe ego na-eha nhata|Profit and break-even
+320|Saurin canje-canje|Àwọn ìyípadà kíákíá|Mgbanwe ngwa ngwa|Quick change
+329|An yi amfani kwanan nan|A lò láìpẹ́|Ejirila n'oge na-adịbeghị anya|Wetin you use recently
+331|Koma-baya (masu canji 2)|Ìpadàsẹ́yìn (àyípadà 2)|Nlọghachi azụ (mgbanwe 2)|Regression (2 things)
+332|Sake lodawa|Tún gbé wọlé|Bughachi ọzọ|Reload
+333|Cire hoto|Yọ àwòrán kúrò|Wepụ foto|Comot di photo
+334|Sakamako|Àbájáde|Nsonaazụ|Result
+335|Sakamakon kimantawa ne kawai. Ba shawarar kuɗi, haraji, doka ko lafiya ba ce.|Àbájáde jẹ́ ìṣirò àfojúsùn nìkan. Kì í ṣe ìmọ̀ràn owó, owó-orí, òfin tàbí ìlera.|Nsonaazụ bụ atụmatụ naanị. Ọ bụghị ndụmọdụ ego, ụtụ isi, iwu ma ọ bụ ahụike.|Result na estimate only. E no be money, tax, law or health advice.
+337|Fara ƙiyasi tukuna. San lambobi da sauri.|Ṣe àfojúsùn ná. Mọ àwọn nọ́ńbà kíákíá.|Buru ụzọ atụ atụmatụ. Mara ọnụọgụ ngwa ngwa.|Rough am first. Know di numbers quick.
+343|Adana kowane wata|Fi pamọ́ oṣooṣù|Chekwaa kwa ọnwa|Save every month
+344|Burin tara kuɗi|Àfojúsùn ìfowópamọ́|Ebumnuche nchekwa ego|Savings target
+348|Duba da kyamara|Ṣàyẹ̀wò pẹ̀lú kámẹ́rà|Nyochaa site na igwefoto|Scan with camera
+350|Nemo masu warwarewa|Wá àwọn olùyanjú|Chọọ ngwa ngwọta|Search solvers
+351|Nemo: rance, matrix, haraji, koma-baya…|Wá: awin, matrix, owó-orí, ìpadàsẹ́yìn…|Chọọ: ego e gbazinyere, matrix, ụtụ isi…|Search: loan, matrix, tax, regression…
+356|Saituna|Ètò|Ntọala|Settings
+357|Nuna a digiri, minti, daƙiƙa|Fi hàn ní ìwọ̀n, ìṣẹ́jú, ìṣẹ́jú-àáyá|Gosi n'ogo, nkeji, nkeji nta|Show as degree, minute, second
+358|Nuna a matsayin juzu'i|Fi hàn bí ìdá|Gosi dị ka mpempe|Show as fraction
+359|Nuna maɓallin dawowa|Fi kọ́kọ́rọ́ ìgbàpadà hàn|Gosi igodo mgbake|Show recovery key
+360|Nuna matakan|Fi àwọn ìgbésẹ̀ hàn|Gosi usoro|Show di steps
+361|Riba mai sauƙi|Èlé onírọ̀rùn|Ọmụrụ ego dị mfe|Simple interest
+362|Ma'auni masu haɗuwa|Àwọn ìdogba àjọṣe|Ihe nhatanha jikọtara|Equations wey join
+367|Warware kowane lissafi|Yanjú ìdogba èyíkéyìí|Dozie nhatanha ọ bụla|Solve any equation
+370|Warware shi|Yanjú rẹ̀|Dozie ya|Solve am
+372|Masu warwarewa|Àwọn olùyanjú|Ngwa ngwọta|Solvers
+373|Wani abu ya faru. An adana bayananka lafiya.|Nǹkan kan ṣẹlẹ̀. Dátà rẹ wà ní ààbò.|Ihe mere. Data gị echekwabara nke ọma.|Somethin spoil. Your data safe.
+376|Raba lissafi da kyauta|Pín owó ìsanwó àti ẹ̀bùn|Kewaa akwụkwọ ụgwọ na onyinye|Share bill and tip
+377|Takardar lissafi|Ìwé ìṣirò|Mpempe akwụkwọ mgbakọ|Spreadsheet
+380|Fara daidaitawa|Bẹ̀rẹ̀ ìṣọ̀kan|Malite nsinkọrọ|Start sync
+382|Ƙididdiga da bayanai|Ìṣirò àti dátà|Ọnụ ọgụgụ na data|Statistics and data
+391|Daidaita tsakanin na'urori|Ìṣọ̀kan láàrin àwọn ẹ̀rọ|Nsinkọrọ n'etiti ngwa dị iche iche|Sync between phones
+393|Daidaitawa a kunne.|Ìṣọ̀kan ń ṣiṣẹ́.|Nsinkọrọ na-arụ ọrụ.|Sync don on.
+395|Daidaita yanzu|Ṣọ̀kan báyìí|Sinkọrọ ugbu a|Sync now
+396|An daidaita.|A ti ṣọ̀kan.|E sinkọrọla.|E don sync.
+399|Adadin da ake nufi|Iye àfojúsùn|Ọnụọgụ a na-achọ|Target amount
+402|Kashin haraji (%)|Ìdá owó-orí (%)|Pasent ụtụ isi (%)|Tax rate (%)
+403|Kuɗin shiga mai haraji / shekara|Owó tí a gbà tó ní owó-orí / ọdún|Ego a na-atụ ụtụ isi / afọ|Income wey dem go tax / year
+405|Sharuɗɗa|Àwọn òfin|Ụkpụrụ|Terms
+427|Jimillar riba|Àpapọ̀ èlé|Ngụkọta ọmụrụ ego|Total interest
+428|Jimilla da kyauta|Àpapọ̀ pẹ̀lú ẹ̀bùn|Ngụkọta ya na onyinye|Total with tip
+430|Jimillar abin da za ka biya|Àpapọ̀ ohun tí wàá san|Ngụkọta ị ga-akwụ|Total wey you go pay
+434|Tafiya da man fetur|Ìrìn àjò àti epo|Njem na mmanụ ụgbọala|Trip and fuel
+435|Kashe a wannan na'ura|Pa á lórí ẹ̀rọ yìí|Gbanyụọ n'ngwa a|Off am for dis phone
+436|Kunna daidaitawa|Tan ìṣọ̀kan|Gbanye nsinkọrọ|On sync
+439|Rubuta matsala ko ƙara hoto tukuna.|Kọ ìṣòro tàbí fi àwòrán kún un ná.|Dee nsogbu ma ọ bụ tinye foto buru ụzọ.|Write di problem or add photo first.
+440|Mai canja ma'auni (duka)|Olùyípadà ìwọ̀n (gbogbo)|Onye na-agbanwe ọtụtụ ihe atụ (niile)|Unit changer (all)
+445|Haɓaka zuwa Pro|Gbéga sí Pro|Welie gaa Pro|Upgrade to Pro
+446|Ɗora hoto|Gbé àwòrán sókè|Bulite foto|Upload photo
+448|VAT / haraji da ragi|VAT / owó-orí àti ẹ̀dínwó|VAT / ụtụ isi na mbelata|VAT / tax and discount
+456|Vectors|Vectors|Vectors|Vectors
+461|Nauyi (kg)|Ìwúwo (kg)|Ibu (kg)|Weight (kg)
+462|Abin da tafiya ko janareta ke kashewa.|Ohun tí ìrìn àjò tàbí jẹ́nẹ́rétọ̀ ń ná.|Ihe njem ma ọ bụ jeneretọ na-efu.|Wetin trip or generator dey cost.
+464|Ana lissafi…|Ó ń ṣírò…|Ọ na-agbakọ…|E dey calculate…
+467|Kashin riba na shekara (%)|Ìdá èlé ọdún (%)|Pasent ọmụrụ ego afọ (%)|Yearly interest rate (%)
+469|Hayar da aka biya a shekara (₦)|Owó ilé tí a san lọ́dún (₦)|Ego ụlọ e kwụrụ n'afọ (₦)|Rent wey you pay for year (₦)
+471|Shekaru|Ọdún|Afọ|Years
+474|Shekarun biya|Ọdún láti san|Afọ ị ga-eji kwụọ|Years to pay
+475|Ba ka kan intanet. Kalkuleta da masu warwarewa na aiki; AI na bukatar intanet.|Kò sí íńtánẹ́ẹ̀tì. Ẹ̀rọ ìṣírò àti àwọn olùyanjú ń ṣiṣẹ́; AI nílò íńtánẹ́ẹ̀tì.|Ị anọghị n'ịntanetị. Kalkuleta na ngwa ngwọta na-arụ ọrụ; AI chọrọ ịntanetị.|You no get internet. Calculator and solvers still dey work; AI need internet.
+476|Lissafin ka zai bayyana a nan.|Àwọn ìṣirò rẹ yóò hàn níbí.|Mgbakọ gị ga-apụta ebe a.|Your calculations go show here.
+477|Bayananka a wannan na'ura|Dátà rẹ lórí ẹ̀rọ yìí|Data gị n'ngwa a|Your data for dis phone
+478|Tarihinka na zama a wannan na'ura sai ka kunna daidaitawa.|Ìtàn rẹ wà lórí ẹ̀rọ yìí àfi tí o bá tan ìṣọ̀kan.|Akụkọ gị na-anọ n'ngwa a ọ gwụla ma ị gbanye nsinkọrọ.|Your history dey stay for dis phone unless you on sync.
+479|Matsalarka|Ìṣòro rẹ|Nsogbu gị|Your problem
+521|tambayoyi da suka rage yau|ìbéèrè tó kù lónìí|ajụjụ fọdụrụ taa|questions wey remain today
+543|← Duk masu warwarewa|← Gbogbo àwọn olùyanjú|← Ngwa ngwọta niile|← All solvers

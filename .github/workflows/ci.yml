@@ -1,0 +1,31 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - run: node tests/build.test.js
+      - run: node tests/smoke.test.js
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install playwright pillow numpy && playwright install --with-deps chromium
+      - run: python3 tests/contrast.py
+      - run: python3 tests/ui_test.py
+      - run: python3 tests/sync_ui_test.py
+      - run: python3 tests/scan_accuracy.py   # skips itself if the held-out fonts are not installed
+      - name: Release build + browser tests on the built site
+        env:
+          SITE_URL: https://example.test
+          API_URL: https://api.example.test
+          CONTACT_EMAIL: ci@example.test
+          LEGAL_COUNTRY: Testland
+          RELEASE: "1"
+          OUT_DIR: ${{ runner.temp }}/dist
+        run: |
+          node scripts/build.js
+          APP_DIR=$OUT_DIR python3 tests/ui_test.py
+          APP_DIR=$OUT_DIR python3 tests/pwa_and_shots.py

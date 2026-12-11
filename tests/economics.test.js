@@ -1,0 +1,12 @@
+const { run } = require("../scripts/economics.js"); let pass = 0, fail = 0; const ok = (n, c, x = "") => { c ? pass++ : (fail++, console.log("FAIL:", n, x)); };
+const r = run({ mau: 1000, payingShare: 0.1, price: 1000, paymentFeePct: 0.02, paymentFlat: 0, proQuestionsPerDay: 1, proActiveDays: 10, freeQuestionsPerUser: 0, costPerQuestion: 5, fixedMonthly: 10000 });
+ok("payers", r.payers === 100); ok("revenue", r.revenue === 100000); ok("fees", r.paymentFees === 2000); ok("AI cost", r.aiCostPro === 5000 && r.aiCostFree === 0); ok("profit", r.profit === 83000, r.profit);
+ok("per-payer margin", r.perPayerMargin === 930, r.perPayerMargin); ok("margin %", r.marginPct === 83, r.marginPct); ok("break-even users", r.breakEvenMau === 108, r.breakEvenMau);
+const { questionCost, feePerPayment, base } = require("../scripts/economics.js");
+ok("token cost: text-only Sonnet 5.5 question ≈ $0.0054", Math.abs(questionCost({ ...base, photoShare: 0, usdRate: 1 }, false) - ((450 * 2 + 450 * 10) / 1e6)) < 1e-9);
+ok("free (cheaper model) question costs far less than Pro", questionCost({ ...base, usdRate: 1 }, true) < questionCost({ ...base, usdRate: 1 }, false) / 10);
+ok("token cost grows with photos", questionCost({ ...base, photoShare: 1 }, false) > questionCost({ ...base, photoShare: 0 }, false));
+ok("Paystack: ₦100 waived under ₦2,500", feePerPayment({ ...base, price: 1500 }) === 22.5, feePerPayment({ ...base, price: 1500 })); ok("Paystack: ₦100 added above ₦2,500", feePerPayment({ ...base, price: 5000 }) === 175); ok("Paystack: capped at ₦2,000", feePerPayment({ ...base, price: 1000000 }) === 2000);
+ok("default model is profitable per payer", run({}).perPayerMargin > 0, JSON.stringify(run({})));
+const loss = run({ price: 10, costPerQuestion: 50 }); ok("loss-making model is flagged", loss.breakEvenMau === null && loss.profit < 0);
+console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

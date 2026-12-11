@@ -1,0 +1,29 @@
+# Render blueprint for the Rough It Out server. A PERSISTENT DISK needs a paid plan: the free plan sleeps and wipes its files,
+# which would erase every sync copy and every paid Pro code on each restart (the server refuses to start in production without DATA_DIR).
+services:
+  - type: web
+    name: roughitout-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    plan: starter
+    autoDeploy: true
+    disk:
+      name: roughitout-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: DATA_DIR, value: /data }
+      - { key: TRUST_PROXY, value: "1" }
+      - { key: TRUST_PROXY_HOPS, value: "1" }        # number of proxies in front of the server; verify with GET /api/whoami (a forged X-Forwarded-For must not change it)
+      - { key: MODEL_FREE, value: claude-haiku-5-5 }  # cheaper model for free questions
+      - { key: MODEL, value: claude-sonnet-5-5 }
+      - { key: LIMIT_PER_IP_PER_DAY, value: "5" }
+      - { key: LIMIT_GLOBAL_PER_DAY, value: "2000" }
+      - { key: LIMIT_GLOBAL_TOKENS_PER_DAY, value: "1500000" }   # hard daily spend cap in tokens: set it from your AI budget
+      - { key: ANTHROPIC_API_KEY, sync: false }
+      - { key: ALLOWED_ORIGIN, sync: false }          # your website address, e.g. https://roughitout.app
+      - { key: LICENSE_SECRET, generateValue: true }  # signs Pro codes; keep it safe
+      - { key: ADMIN_TOKEN, generateValue: true }     # protects /metrics and the admin endpoints
+      # Pro payments (optional): PAYSTACK_SECRET, PRO_PRICE_MINOR, PRO_CURRENCY, PRO_DAYS, PAYSTACK_REQUIRE

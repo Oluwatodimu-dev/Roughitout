@@ -1,0 +1,135 @@
+136|Équations|Ecuaciones|Equações
+137|Effacer toutes les données de cet appareil|Borrar todo en este dispositivo|Apagar tudo neste dispositivo
+138|Effacer l'historique, la mémoire, les réglages et la clé de synchronisation de cet appareil ? Votre copie cloud (le cas échéant) n'est pas supprimée.|¿Borrar el historial, la memoria, los ajustes y la clave de sincronización de este dispositivo? Su copia en la nube (si existe) no se elimina.|Apagar o histórico, a memória, as definições e a chave de sincronização deste dispositivo? A sua cópia na nuvem (se existir) não é eliminada.
+139|Estimation uniquement, pas un conseil financier, fiscal ou médical.|Solo una estimación, no es asesoramiento financiero, fiscal ni médico.|Apenas uma estimativa, não é aconselhamento financeiro, fiscal ou médico.
+140|Estimer x pour y = (facultatif)|Estimar x para y = (opcional)|Estimar x para y = (opcional)
+141|Salaire net estimé / mois|Salario neto estimado / mes|Salário líquido estimado / mês
+142|x estimé|x estimado|x estimado
+143|φ d'Euler(n)|φ de Euler(n)|φ de Euler(n)
+144|Exemple : 2x + y = 5 s'écrit 2 1 5.|Ejemplo: 2x + y = 5 se escribe 2 1 5.|Exemplo: 2x + y = 5 escreve-se 2 1 5.
+145|Exemple : un commerçant achète un sac de riz 45 000 ₦ et en vend 20 mudu... quel est le bénéfice ?|Ejemplo: una tienda compra un saco de arroz por 45 000 ₦ y vende 20 mudu... ¿cuál es la ganancia?|Exemplo: uma loja compra um saco de arroz por 45 000 ₦ e vende 20 mudu... qual é o lucro?
+146|Exponentielle  y = a·b^x|Exponencial  y = a·b^x|Exponencial  y = a·b^x
+147|Exponentielle  y = a·e^(bx)|Exponencial  y = a·e^(bx)|Exponencial  y = a·e^(bx)
+148|Exporter|Exportar|Exportar
+149|L'expression est trop longue (1000 caractères maximum)|La expresión es demasiado larga (máx. 1000 caracteres)|A expressão é demasiado longa (máx. 1000 caracteres)
+150|La factorielle demande un entier de 0 à 170|El factorial necesita un entero de 0 a 170|O fatorial precisa de um inteiro de 0 a 170
+151|Décomposition en facteurs, diviseurs, quotient et reste, PGCD, PPCM.|Factorización, divisores, cociente y resto, MCD, MCM.|Fatorização, divisores, quociente e resto, MDC, MMC.
+152|Part équitable par personne.|Parte justa por persona.|Parte justa por pessoa.
+153|Constante de Faraday|Constante de Faraday|Constante de Faraday
+154|Remplissez chaque champ avec un nombre|Rellene cada campo con un número|Preencha cada campo com um número
+155|Valeur finale|Valor final|Valor final
+156|Trouver|Hallar|Encontrar
+157|Trouve où f(x) = g(x), comme SOLVE de Casio.|Encuentra dónde f(x) = g(x), como SOLVE de Casio.|Encontra onde f(x) = g(x), como o SOLVE da Casio.
+158|Trouve tous les points où la courbe coupe zéro dans l'intervalle, jusqu'à 6 réponses. Les angles suivent DEG/RAD/GRA.|Encuentra todos los puntos donde la curva cruza cero en el intervalo, hasta 6 respuestas. Los ángulos siguen DEG/RAD/GRA.|Encontra todos os pontos onde a curva cruza zero no intervalo, até 6 respostas. Os ângulos seguem DEG/RAD/GRA.
+159|Constante de structure fine|Constante de estructura fina|Constante de estrutura fina
+160|Coûts fixes (loyer, salaires…)|Costes fijos (alquiler, salarios…)|Custos fixos (renda, salários…)
+161|Force|Fuerza|Força
+162|Formule et Vérification (CALC)|Fórmula y Verificación (CALC)|Fórmula e Verificação (CALC)
+163|Formule ou énoncé, p. ex. a*x^2+b ou 2^10 = 1024|Fórmula o enunciado, p. ej. a*x^2+b o 2^10 = 1024|Fórmula ou afirmação, p. ex. a*x^2+b ou 2^10 = 1024
+164|Gratuit|Gratis|Grátis
+165|Effectifs (facultatif, un par valeur)|Frecuencias (opcional, una por valor)|Frequências (opcional, uma por valor)
+166|Les effectifs doivent être des entiers, un pour chaque valeur|Las frecuencias deben ser enteros, uno por cada valor|As frequências devem ser inteiros, um para cada valor
+167|De|Desde|De
+168|De (code)|Desde (código)|De (código)
+169|Coût du carburant|Coste del combustible|Custo do combustível
+170|Fonct|Func|Func
+171|Table de fonction|Tabla de función|Tabela de função
+172|Constante des gaz|Constante de los gases|Constante dos gases
+173|Obtenir le taux en direct|Obtener tasa en vivo|Obter taxa em direto
+174|Donnez 2 à 4 équations, chacune avec (nombre d'inconnues + 1) nombres|Dé de 2 a 4 ecuaciones, cada una con (número de incógnitas + 1) números|Indique 2 a 4 equações, cada uma com (número de incógnitas + 1) números
+175|Grades|Gradianes|Grados
+176|Traceur de graphiques|Trazador de gráficos|Traçador de gráficos
+177|Constante gravitationnelle|Constante gravitacional|Constante gravitacional
+178|Gain de croissance|Crecimiento obtenido|Crescimento obtido
+179|Plage saine|Rango saludable|Intervalo saudável
+180|Plage de poids sain|Rango de peso saludable|Intervalo de peso saudável
+181|Taille (cm)|Estatura (cm)|Altura (cm)
+182|Hexadécimal|Hexadecimal|Hexadecimal
+183|Historique|Historial|Histórico
+184|De combien quelque chose a augmenté ou baissé.|Cuánto subió o bajó algo.|Quanto algo subiu ou desceu.
+185|Combien épargner chaque mois pour atteindre un objectif.|Cuánto ahorrar cada mes para alcanzar una meta.|Quanto poupar por mês para atingir uma meta.
+186|J'ai déjà une clé|Ya tengo una clave|Já tenho uma chave
+187|J'ai enregistré ma clé de récupération|He guardado mi clave de recuperación|Guardei a minha chave de recuperação
+188|Si vous perdez cette clé, votre copie cloud est irrécupérable. Personne, nous compris, ne peut la réinitialiser.|Si pierde esta clave, su copia en la nube no se podrá recuperar. Nadie, ni nosotros, puede restablecerla.|Se perder esta chave, a sua cópia na nuvem não poderá ser recuperada. Ninguém, nem nós, a pode repor.
+189|Importer|Importar|Importar
+190|Importé|Importado|Importado
+191|Expression incomplète|Expresión incompleta|Expressão incompleta
+192|Hausse|Aumento|Aumento
+193|Inéquation|Inecuación|Inequação
+194|Installer l'application|Instalar la aplicación|Instalar a aplicação
+195|Intégrale de f(x) de a à b|Integral de f(x) de a a b|Integral de f(x) de a a b
+196|Intégrale, dérivée, somme et produit de f(x).|Integral, derivada, suma y producto de f(x).|Integral, derivada, soma e produto de f(x).
+197|Intérêts|Intereses|Juros
+198|Intérêts et total à taux fixe.|Intereses y total a tasa fija.|Juros e total a taxa fixa.
+199|Intérêts, capital et solde chaque année.|Intereses, principal y saldo cada año.|Juros, capital e saldo por ano.
+200|Inverse  y = a + b/x|Inversa  y = a + b/x|Inversa  y = a + b/x
+201|Inverse de A|Inversa de A|Inversa de A
+202|La probabilité inverse doit être comprise entre 0 et 1|La probabilidad inversa debe estar entre 0 y 1|A probabilidade inversa deve estar entre 0 e 1
+203|Croissance d'un investissement|Crecimiento de una inversión|Crescimento de um investimento
+204|Un projet en vaut-il la peine ? VAN, TRI et délai de récupération.|¿Vale la pena un proyecto? VAN, TIR y periodo de recuperación.|Compensa um projeto? VAL, TIR e prazo de recuperação.
+205|Gardez votre historique, votre mémoire, votre tableur et vos réglages sur tous vos appareils. Vos données sont chiffrées sur cet appareil avec une clé de récupération que vous seul détenez. Le serveur stocke des données brouillées qu'il ne peut pas lire.|Mantenga su historial, memoria, hoja de cálculo y ajustes en todos sus dispositivos. Sus datos se cifran en este dispositivo con una clave de recuperación que solo usted tiene. El servidor guarda datos codificados que no puede leer.|Mantenha o seu histórico, memória, folha de cálculo e definições em todos os seus dispositivos. Os seus dados são cifrados neste dispositivo com uma chave de recuperação que só você tem. O servidor guarda dados embaralhados que não consegue ler.
+206|Connaissez votre marge et les unités à vendre.|Conozca su margen y las unidades que debe vender.|Conheça a sua margem e as unidades que tem de vender.
+207|Langue|Idioma|Idioma
+208|Dernière synchronisation|Última sincronización|Última sincronização
+209|Longueur|Longitud|Comprimento
+210|Longueur de la projection|Longitud de la proyección|Comprimento da projeção
+211|Les lettres a b c d x y sont vos valeurs. Comme CALC et VERIFY de Casio.|Las letras a b c d x y son sus valores. Como CALC y VERIFY de Casio.|As letras a b c d x y são os seus valores. Como o CALC e o VERIFY da Casio.
+212|Durée (années, jusqu'à 30)|Vida útil (años, hasta 30)|Vida útil (anos, até 30)
+213|La durée doit être un entier de 1 à 30|La vida útil debe ser un entero de 1 a 30|A vida útil deve ser um inteiro de 1 a 30
+214|Linéaire  y = a + bx|Lineal  y = a + bx|Linear  y = a + bx
+215|Associer cet appareil|Vincular este dispositivo|Associar este dispositivo
+216|Associé. Aucune donnée cloud trouvée pour cette clé pour l'instant.|Vinculado. Aún no hay datos en la nube para esa clave.|Associado. Ainda não há dados na nuvem para essa chave.
+217|Associé. Vos données de l'autre appareil sont ici.|Vinculado. Sus datos del otro dispositivo están aquí.|Associado. Os seus dados do outro dispositivo estão aqui.
+218|Litres nécessaires|Litros necesarios|Litros necessários
+219|Montant du prêt|Importe del préstamo|Valor do empréstimo
+220|Remboursement de prêt|Pago de préstamo|Pagamento de empréstimo
+221|Échéancier de prêt (par année)|Calendario del préstamo (por año)|Plano do empréstimo (por ano)
+222|Logarithmique  y = a + b·ln x|Logarítmica  y = a + b·ln x|Logarítmica  y = a + b·ln x
+223|Principal|Principal|Principal
+224|Marge (sur le prix)|Margen (sobre el precio)|Margem (sobre o preço)
+225|Majoration (sur le coût)|Recargo (sobre el coste)|Margem de lucro (sobre o custo)
+226|Masse|Masa|Massa
+227|Erreur de calcul : acos demande une valeur entre −1 et 1|Error matemático: acos necesita un valor entre −1 y 1|Erro matemático: acos precisa de um valor entre −1 e 1
+228|Erreur de calcul : asin demande une valeur entre −1 et 1|Error matemático: asin necesita un valor entre −1 y 1|Erro matemático: asin precisa de um valor entre −1 e 1
+229|Erreur de calcul : le résultat n'est pas un nombre réel|Error matemático: el resultado no es un número real|Erro matemático: o resultado não é um número real
+230|Erreur de calcul : tan n'est pas défini ici|Error matemático: tan no está definida aquí|Erro matemático: tan não está definida aqui
+231|Matrice|Matriz|Matriz
+232|Matrices et vecteurs|Matrices y vectores|Matrizes e vetores
+233|Matrice A (lignes sur des lignes séparées)|Matriz A (filas en líneas separadas)|Matriz A (linhas em linhas separadas)
+234|Matrice B (pour A×B, A+B, A−B)|Matriz B (para A×B, A+B, A−B)|Matriz B (para A×B, A+B, A−B)
+235|Maximum|Máximo|Máximo
+236|Moyenne x̄|Media x̄|Média x̄
+237|Moyenne, écart type, médiane, quartiles, avec effectifs facultatifs.|Media, desviación típica, mediana, cuartiles, con frecuencias opcionales.|Média, desvio padrão, mediana, quartis, com frequências opcionais.
+238|Médiane|Mediana|Mediana
+239|Méthode|Método|Método
+240|Minimum|Mínimo|Mínimo
+241|Salaire minimum par mois (₦), non imposable en dessous ou à égalité|Salario mínimo por mes (₦), exento si es igual o menor|Salário mínimo por mês (₦), isento se igual ou inferior
+242|Minutes|Minutos|Minutos
+243|Parenthèse fermante manquante )|Falta )|Falta )
+244|B manquant|Falta B|Falta B
+245|C manquant|Falta C|Falta C
+246|D manquant|Falta D|Falta D
+247|Modèle|Modelo|Modelo
+248|Volume molaire (TPN)|Volumen molar (CNPT)|Volume molar (CNTP)
+249|Argent et entreprise|Dinero y negocios|Dinheiro e negócios
+250|Versement mensuel|Aporte mensual|Depósito mensal
+251|Salaire brut mensuel (₦)|Salario bruto mensual (₦)|Salário bruto mensal (₦)
+252|Mensualité|Cuota mensual|Prestação mensal
+253|Mensualité, coût total et intérêts.|Cuota mensual, coste total e intereses.|Prestação mensal, custo total e juros.
+254|Salaire mensuel retenu pour la retraite : base + logement + transport (vide = identique au brut)|Salario mensual computable para pensión: base + vivienda + transporte (vacío = igual al bruto)|Salário mensal considerado para a pensão: base + habitação + transporte (vazio = igual ao bruto)
+255|Nécessite Internet.|Necesita Internet.|Precisa de Internet.
+256|Masse du neutron|Masa del neutrón|Massa do neutrão
+257|Nouvelle valeur|Valor nuevo|Valor novo
+258|Pas de solution unique : les équations sont dépendantes ou se contredisent|No hay solución única: las ecuaciones son dependientes o se contradicen|Não há solução única: as equações são dependentes ou contradizem-se
+259|Aucun outil ne correspond à votre recherche. Essayez l'IA pour tout le reste.|Ningún solucionador coincide con su búsqueda. Pruebe la IA para cualquier otra cosa.|Nenhuma ferramenta corresponde à sua pesquisa. Experimente a IA para tudo o resto.
+260|Normale|Normal|Normal
+261|Loi normale uniquement, facultatif : probabilité pour l'inverse (0 à 1)|Solo normal, opcional: probabilidad para la inversa (0 a 1)|Apenas normal, opcional: probabilidade para a inversa (0 a 1)
+262|Probabilités normale, binomiale et de Poisson.|Probabilidades normal, binomial y de Poisson.|Probabilidades normal, binomial e de Poisson.
+263|Normale : écart type σ · Binomiale : probabilité p|Normal: desviación σ · Binomial: probabilidad p|Normal: desvio padrão σ · Binomial: probabilidade p
+264|Normale : moyenne μ · Binomiale : essais n · Poisson : moyenne λ|Normal: media μ · Binomial: ensayos n · Poisson: media λ|Normal: média μ · Binomial: tentativas n · Poisson: média λ
+265|Ce n'est pas une équation|No es una ecuación|Não é uma equação
+266|Note|Nota|Nota
+267|Nombre|Número|Número
+268|Bases numériques|Bases numéricas|Bases numéricas
+269|Le nombre est en|El número está en|O número está em
+270|Nombre de diviseurs|Número de divisores|Número de divisores

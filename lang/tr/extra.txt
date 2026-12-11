@@ -1,0 +1,119 @@
+Ask AI|Demander à l'IA|Preguntar a la IA|Perguntar à IA|Tambayi AI|Béèrè AI|Jụọ AI|Ask AI
+All|Tout|Todo|Tudo|Duka|Gbogbo|Niile|All
+Mem|Mém|Mem|Mem|Ƙwaƙwalwa|Ìrántí|Ncheta|Mem
+Eng|Ing|Ing|Eng|Eng|Eng|Eng|Eng
+Pro|Pro|Pro|Pro|Pro|Pro|Pro|Pro
+Nigeria PAYE (2026)|PAYE Nigéria (2026)|PAYE Nigeria (2026)|PAYE Nigéria (2026)|PAYE na Najeriya (2026)|PAYE Nàìjíríà (2026)|PAYE Naịjịrịa (2026)|Nigeria PAYE (2026)
+Search 39 solvers: loan, matrix, tax, regression…|Rechercher 39 outils : prêt, matrice, impôt, régression…|Buscar 39 solucionadores: préstamo, matriz, impuesto, regresión…|Pesquisar 39 ferramentas: empréstimo, matriz, imposto, regressão…|Nemo masu warwarewa 39: rance, matrix, haraji…|Wá àwọn olùyanjú 39: awin, matrix, owó-orí…|Chọọ ngwa ngwọta 39: ego e gbazinyere, matrix, ụtụ isi…|Search 39 solvers: loan, matrix, tax…
+No cloud copy found for that key. Check it for typing mistakes.|Aucune copie cloud trouvée pour cette clé. Vérifiez qu'il n'y a pas de faute de frappe.|No se encontró ninguna copia en la nube para esa clave. Revise que no haya errores al escribirla.|Nenhuma cópia na nuvem encontrada para essa chave. Verifique se há erros de digitação.|Ba a sami kwafin girgije da wannan maɓalli ba. Duba kuskuren rubutu.|A kò rí ẹ̀dà àwọsánmọ̀ fún kọ́kọ́rọ́ yẹn. Ṣàyẹ̀wò àṣìṣe kíkọ.|Achọtaghị mkpuchi n'igwe ojii maka igodo ahụ. Lelee mperi mkpụrụedemede.|No cloud copy dey for dat key. Check am well for spelling mistake.
+Scan|Scanner|Escanear|Digitalizar|Duba|Ṣàyẹ̀wò|Nyochaa|Scan
+Scan a printed sum with the camera|Scanner un calcul imprimé avec l'appareil photo|Escanear una operación impresa con la cámara|Digitalizar uma conta impressa com a câmara|Duba lissafin da aka buga da kyamara|Ṣàyẹ̀wò ìṣirò tí a tẹ̀ pẹ̀lú kámẹ́rà|Nyochaa mgbakọ e biri ebi site na igwefoto|Scan printed sum with camera
+Scan a sum|Scanner un calcul|Escanear una operación|Digitalizar uma conta|Duba lissafi|Ṣàyẹ̀wò ìṣirò|Nyochaa mgbakọ|Scan sum
+Point the camera at a printed calculation. It works offline: nothing leaves your phone.|Pointez l'appareil photo vers un calcul imprimé. Cela fonctionne hors ligne : rien ne quitte votre téléphone.|Apunte la cámara a una operación impresa. Funciona sin conexión: nada sale de su teléfono.|Aponte a câmara a uma conta impressa. Funciona offline: nada sai do seu telemóvel.|Nuna kyamara ga lissafin da aka buga. Yana aiki ba tare da intanet ba: babu abin da ke barin wayarka.|Tọ́ka kámẹ́rà sí ìṣirò tí a tẹ̀. Ó ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì: kò sí ohun tó ń jáde lórí fóònù rẹ.|Chọta igwefoto n'ọgụgụ e biri ebi. Ọ na-arụ ọrụ na-enweghị ịntanetị: ọ nweghị ihe na-apụ n'ekwentị gị.|Point camera to printed sum. E dey work without internet: nothing dey comot from your phone.
+Handwriting and word problems: use Ask AI.|Écriture manuscrite et problèmes en mots : utilisez l'IA.|Escritura a mano y problemas con palabras: use la IA.|Escrita à mão e problemas em palavras: use a IA.|Rubutun hannu da matsalolin kalmomi: yi amfani da Tambayi AI.|Ọwọ́ kíkọ àti ìṣòro ní ọ̀rọ̀: lo Béèrè AI.|Ihe e ji aka dee na nsogbu okwu: jiri Jụọ AI.|Hand writing and word wahala: use Ask AI.
+Take photo|Prendre une photo|Tomar foto|Tirar foto|Ɗauki hoto|Ya àwòrán|Were foto|Snap photo
+Choose photo|Choisir une photo|Elegir foto|Escolher foto|Zaɓi hoto|Yan àwòrán|Họrọ foto|Pick photo
+Scanning…|Analyse en cours…|Escaneando…|A digitalizar…|Ana dubawa…|Ń ṣàyẹ̀wò…|Na-enyocha…|E dey scan…
+The scanner could not start. Please reload.|Le scanner n'a pas pu démarrer. Veuillez recharger.|El escáner no pudo iniciarse. Recargue la página.|O digitalizador não conseguiu iniciar. Recarregue.|Na'urar duba ba ta fara ba. Da fatan sake lodawa.|Olùṣàyẹ̀wò kò lè bẹ̀rẹ̀. Jọ̀wọ́ tún gbé wọlé.|Onye nyocha amalitegh. Biko bughachi ọzọ.|Scanner no fit start. Abeg reload.
+No text found. Try a closer, brighter, straighter photo.|Aucun texte trouvé. Essayez une photo plus proche, plus lumineuse et plus droite.|No se encontró texto. Pruebe con una foto más cercana, más clara y más recta.|Nenhum texto encontrado. Tente uma foto mais próxima, mais clara e mais reta.|Ba a sami rubutu ba. Gwada hoto kusa, mai haske, kuma madaidaiciya.|A kò rí ọ̀rọ̀. Gbìyànjú àwòrán tó sún mọ́, tó mọ́lẹ̀, tó sì tọ́.|Achọtaghị okwu. Nwaa foto dị nso, nwere ọkụ, ma kwụ ọtọ.|No text dey. Try photo wey near, bright and straight.
+Several lines found. Pick one:|Plusieurs lignes trouvées. Choisissez-en une :|Se encontraron varias líneas. Elija una:|Foram encontradas várias linhas. Escolha uma:|An sami layuka da yawa. Zaɓi ɗaya:|A rí ọ̀pọ̀ ìlà. Yan ọ̀kan:|Achọtara ọtụtụ ahịrị. Họrọ otu:|E get plenty lines. Pick one:
+Recognised text (fix any mistakes)|Texte reconnu (corrigez les erreurs)|Texto reconocido (corrija los errores)|Texto reconhecido (corrija os erros)|Rubutun da aka gane (gyara kuskure)|Ọ̀rọ̀ tí a mọ̀ (ṣàtúnṣe àṣìṣe)|Okwu e mere (dozie njehie)|Text wey dem read (fix any mistake)
+Use in calculator|Utiliser dans la calculatrice|Usar en la calculadora|Usar na calculadora|Yi amfani a kalkuleta|Lò nínú ẹ̀rọ ìṣírò|Jiri na kalkuleta|Use am for calculator
+Ask AI instead|Demander plutôt à l'IA|Preguntar mejor a la IA|Perguntar antes à IA|Tambayi AI maimakon haka|Béèrè AI dípò|Jụọ AI kama|Ask AI instead
+Red and orange boxes are characters the scanner is less sure about. Always check the numbers.|Les cadres rouges et orange sont des caractères dont le scanner est moins sûr. Vérifiez toujours les chiffres.|Los recuadros rojos y naranjas son caracteres de los que el escáner está menos seguro. Compruebe siempre los números.|As caixas vermelhas e laranja são caracteres de que o digitalizador está menos seguro. Confirme sempre os números.|Akwatunan ja da lemu haruffa ne da na'urar ba ta tabbata da su ba. Ka koyaushe duba lambobin.|Àwọn àpótí pupa àti ọsàn jẹ́ àwọn ọ̀rọ̀ tí olùṣàyẹ̀wò kò dá lójú. Máa ṣàyẹ̀wò àwọn nọ́ńbà nígbà gbogbo.|Igbe uhie na oroma bụ mkpụrụedemede onye nyocha enweghị nkwenye. Lelee ọnụọgụ mgbe niile.|Red and orange boxes na letter wey scanner no too sure. Always check di numbers.
+Your photo|Votre photo|Su foto|A sua foto|Hotonka|Àwòrán rẹ|Foto gị|Your photo
+Send feedback or report a mistake|Envoyer un avis ou signaler une erreur|Enviar comentarios o informar de un error|Enviar comentários ou comunicar um erro|Aika ra'ayi ko bayar da rahoton kuskure|Fi èsì ránṣẹ́ tàbí ròyìn àṣìṣe|Zipu nzaghachi ma ọ bụ kọọ njehie|Send feedback or report mistake
+Absolute value|Valeur absolue|Valor absoluto|Valor absoluto||||
+Add to memory|Ajouter à la mémoire|Añadir a la memoria|Adicionar à memória||||
+Backspace|Effacer le dernier caractère|Borrar el último carácter|Apagar o último carácter||||
+Change sign|Changer le signe|Cambiar el signo|Mudar o sinal||||
+Clear|Effacer|Borrar|Limpar||||
+Clear all variables|Effacer toutes les variables|Borrar todas las variables|Limpar todas as variáveis||||
+Clear history|Effacer l'historique|Borrar el historial|Limpar o histórico||||
+Clear memory|Effacer la mémoire|Borrar la memoria|Limpar a memória||||
+Close bracket|Fermer la parenthèse|Cerrar paréntesis|Fechar parêntese||||
+Combinations|Combinaisons|Combinaciones|Combinações||||
+Comma|Virgule|Coma|Vírgula||||
+Cosine|Cosinus|Coseno|Cosseno||||
+Cube|Cube|Cubo|Cubo||||
+Cube root|Racine cubique|Raíz cúbica|Raiz cúbica||||
+Dashed line|Trait pointillé|Línea discontinua|Linha tracejada||||
+Decimal point|Point décimal|Punto decimal|Ponto decimal||||
+Delete|Supprimer|Eliminar|Eliminar||||
+Divide|Diviser|Dividir|Dividir||||
+Do not photograph ID cards, bank details or other people.|Ne photographiez pas de pièces d'identité, de coordonnées bancaires ni d'autres personnes.|No fotografíe documentos de identidad, datos bancarios ni a otras personas.|Não fotografe documentos de identificação, dados bancários nem outras pessoas.||||
+E to the power|E puissance|E elevado a|E elevado a||||
+Enter a current rate from your bank or the central bank, or tap Get live rate (needs internet).|Saisissez un taux actuel de votre banque ou de la banque centrale, ou touchez « Obtenir le taux en direct » (nécessite Internet).|Introduzca una tasa actual de su banco o del banco central, o toque «Obtener tasa en vivo» (necesita Internet).|Introduza uma taxa atual do seu banco ou do banco central, ou toque em «Obter taxa em direto» (precisa de Internet).||||
+Equals|Égal|Igual|Igual||||
+Euler's number e|Nombre d'Euler e|Número e de Euler|Número e de Euler||||
+Factorial|Factorielle|Factorial|Fatorial||||
+Femto, times ten to the minus fifteen|Femto, fois dix puissance moins quinze|Femto, por diez a la menos quince|Femto, vezes dez elevado a menos quinze||||
+Fraction part|Partie fractionnaire|Parte fraccionaria|Parte fracionária||||
+Giga, times ten to the nine|Giga, fois dix puissance neuf|Giga, por diez a la nueve|Giga, vezes dez elevado a nove||||
+Greatest common divisor|Plus grand diviseur commun|Máximo común divisor|Máximo divisor comum||||
+Height is in centimetres: type 170, not 1.7|La taille est en centimètres : tapez 170, pas 1,7|La estatura va en centímetros: escriba 170, no 1,7|A altura é em centímetros: escreva 170, não 1,7||||
+Help improve the app|Aider à améliorer l'application|Ayudar a mejorar la aplicación|Ajudar a melhorar a aplicação||||
+Hyperbolic cosine|Cosinus hyperbolique|Coseno hiperbólico|Cosseno hiperbólico||||
+Hyperbolic sine|Sinus hyperbolique|Seno hiperbólico|Seno hiperbólico||||
+Hyperbolic tangent|Tangente hyperbolique|Tangente hiperbólica|Tangente hiperbólica||||
+Integer part|Partie entière|Parte entera|Parte inteira||||
+Inverse cosine|Arc cosinus|Arco coseno|Arco cosseno||||
+Inverse hyperbolic cosine|Argument cosinus hyperbolique|Coseno hiperbólico inverso|Cosseno hiperbólico inverso||||
+Inverse hyperbolic sine|Argument sinus hyperbolique|Seno hiperbólico inverso|Seno hiperbólico inverso||||
+Inverse hyperbolic tangent|Argument tangente hyperbolique|Tangente hiperbólica inversa|Tangente hiperbólica inversa||||
+Inverse sine|Arc sinus|Arco seno|Arco seno||||
+Inverse tangent|Arc tangente|Arco tangente|Arco tangente||||
+Kilo, times ten to the three|Kilo, fois dix puissance trois|Kilo, por diez a la tres|Quilo, vezes dez elevado a três||||
+Least common multiple|Plus petit commun multiple|Mínimo común múltiplo|Mínimo múltiplo comum||||
+Logarithm|Logarithme|Logaritmo|Logaritmo||||
+Mega, times ten to the six|Méga, fois dix puissance six|Mega, por diez a la seis|Mega, vezes dez elevado a seis||||
+Micro, times ten to the minus six|Micro, fois dix puissance moins six|Micro, por diez a la menos seis|Micro, vezes dez elevado a menos seis||||
+Milli, times ten to the minus three|Milli, fois dix puissance moins trois|Mili, por diez a la menos tres|Mili, vezes dez elevado a menos três||||
+Minus|Moins|Menos|Menos||||
+Missing operator between numbers|Il manque un opérateur entre les nombres|Falta un operador entre los números|Falta um operador entre os números||||
+Multiply|Multiplier|Multiplicar|Multiplicar||||
+Nano, times ten to the minus nine|Nano, fois dix puissance moins neuf|Nano, por diez a la menos nueve|Nano, vezes dez elevado a menos nove||||
+Natural logarithm|Logarithme népérien|Logaritmo natural|Logaritmo natural||||
+Not allowed. This copy can only be changed from a device that has the recovery key.|Non autorisé. Cette copie ne peut être modifiée que depuis un appareil qui possède la clé de récupération.|No permitido. Esta copia solo se puede cambiar desde un dispositivo que tenga la clave de recuperación.|Não permitido. Esta cópia só pode ser alterada a partir de um dispositivo que tenha a chave de recuperação.||||
+Only the error text, the app version and your language are sent. Never your calculations, history or photos.|Seuls le texte de l'erreur, la version de l'application et votre langue sont envoyés. Jamais vos calculs, votre historique ou vos photos.|Solo se envían el texto del error, la versión de la aplicación y su idioma. Nunca sus cálculos, su historial ni sus fotos.|Apenas são enviados o texto do erro, a versão da aplicação e o seu idioma. Nunca os seus cálculos, o seu histórico nem as suas fotos.||||
+Open bracket|Ouvrir la parenthèse|Abrir paréntesis|Abrir parêntese||||
+Percent|Pourcentage|Porcentaje|Percentagem||||
+Permutations|Arrangements|Permutaciones|Arranjos||||
+Pico, times ten to the minus twelve|Pico, fois dix puissance moins douze|Pico, por diez a la menos doce|Pico, vezes dez elevado a menos doze||||
+Plus|Plus|Más|Mais||||
+Previous answer|Réponse précédente|Respuesta anterior|Resposta anterior||||
+Random number|Nombre aléatoire|Número aleatorio|Número aleatório||||
+Random whole number|Entier aléatoire|Entero aleatorio|Inteiro aleatório||||
+Recall memory|Rappeler la mémoire|Recuperar la memoria|Recuperar a memória||||
+Reciprocal|Inverse|Inverso|Inverso||||
+Remainder|Reste|Resto|Resto||||
+Root|Racine|Raíz|Raiz||||
+Round|Arrondir|Redondear|Arredondar||||
+Round down|Arrondir par défaut|Redondear hacia abajo|Arredondar para baixo||||
+Round up|Arrondir par excès|Redondear hacia arriba|Arredondar para cima||||
+Send anonymous error reports|Envoyer des rapports d'erreur anonymes|Enviar informes de errores anónimos|Enviar relatórios de erros anónimos||||
+Share|Partager|Compartir|Partilhar||||
+Sign|Signe|Signo|Sinal||||
+Sine|Sinus|Seno|Seno||||
+Solid line|Trait plein|Línea continua|Linha contínua||||
+Square|Carré|Cuadrado|Quadrado||||
+Square root|Racine carrée|Raíz cuadrada|Raiz quadrada||||
+Still working… the server may be waking up|Toujours en cours… le serveur est peut-être en train de se réveiller|Sigue en proceso… el servidor puede estar despertando|Ainda a trabalhar… o servidor pode estar a acordar||||
+Store in|Enregistrer dans|Guardar en|Guardar em||||
+Subtract from memory|Soustraire de la mémoire|Restar de la memoria|Subtrair da memória||||
+Tangent|Tangente|Tangente|Tangente||||
+Ten to the power|Dix puissance|Diez elevado a|Dez elevado a||||
+Tera, times ten to the twelve|Téra, fois dix puissance douze|Tera, por diez a la doce|Tera, vezes dez elevado a doze||||
+That recovery key has a typing mistake. Check it and try again.|Cette clé de récupération contient une faute de frappe. Vérifiez-la et réessayez.|Esa clave de recuperación tiene un error al escribirla. Revísela e inténtelo de nuevo.|Essa chave de recuperação tem um erro de digitação. Verifique-a e tente de novo.||||
+That recovery key is not valid. It has 28 letters and numbers.|Cette clé de récupération n'est pas valide. Elle comporte 28 lettres et chiffres.|Esa clave de recuperación no es válida. Tiene 28 letras y números.|Essa chave de recuperação não é válida. Tem 28 letras e números.||||
+The human check failed. Please try again.|La vérification humaine a échoué. Veuillez réessayer.|La verificación humana falló. Inténtelo de nuevo.|A verificação humana falhou. Tente de novo.||||
+The loan must last from one month (0.09 years) to 100 years|Le prêt doit durer de un mois (0,09 an) à 100 ans|El préstamo debe durar de un mes (0,09 años) a 100 años|O empréstimo deve durar de um mês (0,09 anos) a 100 anos||||
+The loan must last from one month (0.09 years) to 40 years|Le prêt doit durer de un mois (0,09 an) à 40 ans|El préstamo debe durar de un mes (0,09 años) a 40 años|O empréstimo deve durar de um mês (0,09 anos) a 40 anos||||
+The period must last from one month (0.09 years) to 100 years|La période doit durer de un mois (0,09 an) à 100 ans|El periodo debe durar de un mes (0,09 años) a 100 años|O período deve durar de um mês (0,09 anos) a 100 anos||||
+Times ten to the power|Fois dix puissance|Por diez elevado a|Vezes dez elevado a||||
+Turn off sync on this device? Make sure you have saved your recovery key: this device is the only place it is stored.|Désactiver la synchronisation sur cet appareil ? Assurez-vous d'avoir enregistré votre clé de récupération : cet appareil est le seul endroit où elle est stockée.|¿Desactivar la sincronización en este dispositivo? Asegúrese de haber guardado su clave de recuperación: este dispositivo es el único lugar donde está guardada.|Desativar a sincronização neste dispositivo? Certifique-se de que guardou a sua chave de recuperação: este dispositivo é o único local onde está guardada.||||
+Variable|Variable|Variable|Variável||||
+Weight is in kilograms: for example 70|Le poids est en kilogrammes : par exemple 70|El peso va en kilogramos: por ejemplo 70|O peso é em quilogramas: por exemplo 70||||
+{0} must be a whole number|{0} doit être un nombre entier|{0} debe ser un número entero|{0} deve ser um número inteiro||||
+{0} must be above {1}|{0} doit être supérieur à {1}|{0} debe ser mayor que {1}|{0} deve ser maior que {1}||||
+{0} must be between {1} and {2}|{0} doit être compris entre {1} et {2}|{0} debe estar entre {1} y {2}|{0} deve estar entre {1} e {2}||||

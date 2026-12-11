@@ -1,0 +1,11 @@
+{
+  "appId": "com.deevahdev.roughitout",
+  "appName": "Rough It Out",
+  "webDir": "../dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "always"
+  }
+}

@@ -1,0 +1,3 @@
+body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#14203a;background:#f6f8fc}
+@media(prefers-color-scheme:dark){body{color:#e8ecf7;background:#0b1020}a{color:#ffb83d}}
+h1{letter-spacing:-.02em}h2{margin-top:28px;font-size:19px}.warn{border-left:4px solid #ffb83d;padding:8px 14px;background:rgba(255,184,61,.12)}

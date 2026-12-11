@@ -1,0 +1,135 @@
+271|Nombres et angles|Números y ángulos|Números e ângulos
+272|Octal|Octal|Octal
+273|Ancienne valeur|Valor anterior|Valor antigo
+274|L'ancienne valeur ne peut pas être 0|El valor anterior no puede ser 0|O valor antigo não pode ser 0
+275|Une équation par ligne : les coefficients puis le second membre|Una ecuación por línea: los coeficientes y luego el término independiente|Uma equação por linha: os coeficientes e depois o segundo membro
+276|Paires en un clic : km↔mi, °C↔°F, kg↔lb et plus.|Pares de un toque: km↔mi, °C↔°F, kg↔lb y más.|Pares num toque: km↔mi, °C↔°F, kg↔lb e mais.
+277|Opération|Operación|Operação
+278|Autres déductions annuelles possibles, p. ex. NHF, NHIS (₦)|Otras deducciones anuales aplicables, p. ej. NHF, NHIS (₦)|Outras deduções anuais possíveis, p. ex. NHF, NHIS (₦)
+279|PAYE / mois|PAYE / mes|PAYE / mês
+280|PAYE / an|PAYE / año|PAYE / ano
+281|Délai de récupération|Periodo de recuperación|Prazo de recuperação
+282|Retraite / mois|Pensión / mes|Pensão / mês
+283|Personnes|Personas|Pessoas
+284|Variation en pourcentage|Variación porcentual|Variação percentual
+285|Photographiez un problème ou saisissez-le. Vous obtenez des étapes détaillées et une réponse claire.|Fotografíe un problema o escríbalo. Obtendrá pasos detallados y una respuesta clara.|Fotografe um problema ou escreva-o. Obtém passos detalhados e uma resposta clara.
+286|Choisissez les deux dates|Elija ambas fechas|Escolha as duas datas
+287|Constante de Planck|Constante de Planck|Constante de Planck
+288|Choisissez une photo (JPG, PNG, WebP ou HEIC).|Elija una foto (JPG, PNG, WebP o HEIC).|Escolha uma foto (JPG, PNG, WebP ou HEIC).
+289|Insérez des valeurs dans une formule, ou vérifiez si un énoncé est vrai.|Sustituya valores en una fórmula o compruebe si un enunciado es verdadero.|Substitua valores numa fórmula ou verifique se uma afirmação é verdadeira.
+290|Poisson|Poisson|Poisson
+291|Forme polaire de z₁|Forma polar de z₁|Forma polar de z₁
+292|Polaire ⇄ rectangulaire|Polar ⇄ rectangular|Polar ⇄ retangular
+293|Équation polynomiale|Ecuación polinómica|Equação polinomial
+294|Écart type de la population σx|Desviación típica poblacional σx|Desvio padrão populacional σx
+295|Puissance|Potencia|Potência
+296|Puissance  y = a·x^b|Potencial  y = a·x^b|Potência  y = a·x^b
+297|La puissance n doit être un entier de 0 à 30|La potencia n debe ser un entero de 0 a 30|A potência n deve ser um inteiro de 0 a 30
+298|x à prévoir ne peut pas être 0|El x a predecir no puede ser 0|O x a prever não pode ser 0
+299|x à prévoir doit être supérieur à 0|El x a predecir debe ser mayor que 0|O x a prever deve ser maior que 0
+300|Prévoir y pour x =|Predecir y para x =|Prever y para x =
+301|y prévu|y predicho|y previsto
+302|Pression|Presión|Pressão
+303|Le prix doit dépasser le coût pour dégager un bénéfice|El precio debe superar el coste para obtener beneficio|O preço deve ser superior ao custo para haver lucro
+304|Prix par litre|Precio por litro|Preço por litro
+305|Facteurs premiers|Factores primos|Fatores primos
+306|Facteurs premiers et entiers|Factores primos y enteros|Fatores primos e inteiros
+307|Premier ?|¿Primo?|Primo?
+308|Confidentialité|Privacidad|Privacidade
+309|Code Pro (facultatif)|Código Pro (opcional)|Código Pro (opcional)
+310|Code Pro et réglages du serveur|Código Pro y ajustes del servidor|Código Pro e definições do servidor
+311|Pro activé. Merci !|Pro activado. ¡Gracias!|Pro ativado. Obrigado!
+312|Produit de f(x), x = a à b|Producto de f(x), x = a hasta b|Produto de f(x), x = a até b
+313|Bénéfice et seuil de rentabilité|Beneficio y punto de equilibrio|Lucro e ponto de equilíbrio
+314|Bénéfice par unité|Beneficio por unidad|Lucro por unidade
+315|Projection de A sur B|Proyección de A sobre B|Projeção de A sobre B
+316|Masse du proton|Masa del protón|Massa do protão
+317|Quadratique  y = a + bx + cx²|Cuadrática  y = a + bx + cx²|Quadrática  y = a + bx + cx²
+318|Équation du second degré|Ecuación cuadrática|Equação quadrática
+319|Quartique  y = a + bx + … + ex⁴|Cuártica  y = a + bx + … + ex⁴|Quártica  y = a + bx + … + ex⁴
+320|Conversions rapides|Conversiones rápidas|Conversões rápidas
+321|Radians|Radianes|Radianos
+322|Radians en π|Radianes en π|Radianos em π
+323|Rang|Rango|Característica
+324|Rang de A|Rango de A|Característica de A
+325|Le taux doit être supérieur à −100 %|La tasa debe ser mayor que −100 %|A taxa deve ser superior a −100%
+326|Taux mis à jour|Tasa actualizada|Taxa atualizada
+327|Proportion|Razón|Razão
+328|Racines réelles|Raíces reales|Raízes reais
+329|Utilisés récemment|Usados recientemente|Usados recentemente
+330|Clé de récupération de votre autre appareil|Clave de recuperación de su otro dispositivo|Chave de recuperação do seu outro dispositivo
+331|Régression (2 variables)|Regresión (2 variables)|Regressão (2 variáveis)
+332|Recharger|Recargar|Recarregar
+333|Retirer la photo|Quitar la foto|Remover a foto
+334|Résultat|Resultado|Resultado
+335|Les résultats sont des estimations à titre informatif. Ce n'est pas un conseil financier, fiscal, juridique ou médical.|Los resultados son estimaciones solo informativas. No es asesoramiento financiero, fiscal, legal ni médico.|Os resultados são estimativas apenas informativas. Não é aconselhamento financeiro, fiscal, jurídico ou médico.
+336|L'indice de la racine ne peut pas être 0|El índice de la raíz no puede ser 0|O índice da raiz não pode ser 0
+337|Estimez d'abord. Connaissez vite les chiffres.|Calcule primero a grandes rasgos. Conozca los números rápido.|Faça primeiro uma estimativa. Conheça os números depressa.
+338|Forme échelonnée réduite (RREF)|Forma escalonada reducida (RREF)|Forma escalonada reduzida (RREF)
+339|Constante de Rydberg|Constante de Rydberg|Constante de Rydberg
+340|La valeur résiduelle doit être comprise entre 0 et le coût|El valor residual debe estar entre 0 y el coste|O valor residual deve estar entre 0 e o custo
+341|Valeur résiduelle|Valor residual|Valor residual
+342|Écart type de l'échantillon sx|Desviación típica muestral sx|Desvio padrão amostral sx
+343|Épargne mensuelle|Ahorro mensual|Poupança mensal
+344|Objectif d'épargne|Meta de ahorro|Meta de poupança
+345|Scalaire k (pour k × A)|Escalar k (para k × A)|Escalar k (para k × A)
+346|Scalaire k, ou puissance n (entier)|Escalar k, o potencia n (entero)|Escalar k, ou potência n (inteiro)
+347|Scannez un problème avec votre appareil photo ou saisissez un problème en mots, et obtenez des étapes détaillées.|Escanee un problema con la cámara o escriba cualquier problema con palabras y obtenga pasos detallados.|Digitalize um problema com a câmara ou escreva qualquer problema em palavras e obtenha passos detalhados.
+348|Scanner avec l'appareil photo|Escanear con la cámara|Digitalizar com a câmara
+349|Chercher à partir de x =|Buscar desde x =|Procurar a partir de x =
+350|Rechercher des outils|Buscar solucionadores|Pesquisar ferramentas
+351|Rechercher : prêt, matrice, impôt, régression…|Buscar: préstamo, matriz, impuesto, regresión…|Pesquisar: empréstimo, matriz, imposto, regressão…
+352|Deuxième courbe (facultatif)|Segunda curva (opcional)|Segunda curva (opcional)
+353|Deuxième nombre pour ET / OU / OU EXCLUSIF (facultatif)|Segundo número para AND / OR / XOR (opcional)|Segundo número para AND / OR / XOR (opcional)
+354|Secondes|Segundos|Segundos
+355|Prix de vente par unité|Precio de venta por unidad|Preço de venda por unidade
+356|Réglages|Ajustes|Definições
+357|Afficher en degrés, minutes, secondes|Mostrar en grados, minutos, segundos|Mostrar em graus, minutos, segundos
+358|Afficher en fraction|Mostrar como fracción|Mostrar como fração
+359|Afficher la clé de récupération|Mostrar la clave de recuperación|Mostrar a chave de recuperação
+360|Afficher les étapes|Mostrar los pasos|Mostrar os passos
+361|Intérêts simples|Interés simple|Juro simples
+362|Systèmes d'équations|Ecuaciones simultáneas|Equações simultâneas
+363|Solution|Solución|Solução
+364|Résoudre|Resolver|Resolver
+365|Résout 2, 3 ou 4 inconnues.|Resuelve 2, 3 o 4 incógnitas.|Resolve 2, 3 ou 4 incógnitas.
+366|Résout A : B = C : D pour le nombre manquant.|Resuelve A : B = C : D para el número que falta.|Resolve A : B = C : D para o número em falta.
+367|Résoudre n'importe quelle équation|Resolver cualquier ecuación|Resolver qualquer equação
+368|Résout ax² + bx + c = 0.|Resuelve ax² + bx + c = 0.|Resolve ax² + bx + c = 0.
+369|Résout les degrés 2, 3 ou 4 (racines réelles et complexes).|Resuelve grados 2, 3 o 4 (raíces reales y complejas).|Resolve os graus 2, 3 ou 4 (raízes reais e complexas).
+370|Résoudre|Resolver|Resolver
+371|Résout les inéquations polynomiales jusqu'au degré 4.|Resuelve inecuaciones polinómicas hasta grado 4.|Resolve inequações polinomiais até ao grau 4.
+372|Outils|Solucionadores|Ferramentas
+373|Un problème est survenu. Vos données enregistrées sont en sécurité.|Algo salió mal. Sus datos guardados están seguros.|Algo correu mal. Os seus dados guardados estão seguros.
+374|Vitesse|Velocidad|Velocidade
+375|Vitesse de la lumière|Velocidad de la luz|Velocidade da luz
+376|Partage d'addition et pourboire|Dividir cuenta y propina|Dividir conta e gorjeta
+377|Tableur|Hoja de cálculo|Folha de cálculo
+378|Atmosphère normale|Atmósfera estándar|Atmosfera padrão
+379|Gravité normale|Gravedad estándar|Gravidade padrão
+380|Démarrer la synchronisation|Iniciar la sincronización|Iniciar a sincronização
+381|Montant de départ|Importe inicial|Valor inicial
+382|Statistiques et données|Estadística y datos|Estatística e dados
+383|Statistiques (1 variable)|Estadística (1 variable)|Estatística (1 variável)
+384|Stefan–Boltzmann|Stefan–Boltzmann|Stefan–Boltzmann
+385|Pas|Paso|Passo
+386|Le pas doit être supérieur à 0 et « jusqu'à x » ne doit pas être inférieur à « de x »|El paso debe ser mayor que 0 y «hasta x» no puede ser menor que «desde x»|O passo deve ser maior que 0 e «até x» não pode ser menor que «de x»
+387|Linéaire|Lineal|Linear
+388|Amortissement linéaire ou dégressif double.|Lineal o por saldo doblemente decreciente.|Linear ou por saldo duplamente decrescente.
+389|Somme des diviseurs|Suma de divisores|Soma dos divisores
+390|Somme des carrés Σx²|Suma de cuadrados Σx²|Soma dos quadrados Σx²
+391|Synchronisation entre appareils|Sincronización entre dispositivos|Sincronização entre dispositivos
+392|La synchronisation est désactivée sur cet appareil. Votre copie cloud existe toujours.|La sincronización está desactivada en este dispositivo. Su copia en la nube sigue existiendo.|A sincronização está desativada neste dispositivo. A sua cópia na nuvem continua a existir.
+393|La synchronisation est activée.|La sincronización está activada.|A sincronização está ativada.
+394|La synchronisation est entrée en conflit avec un autre appareil. Réessayez dans un instant.|La sincronización chocó con otro dispositivo. Inténtelo de nuevo en un momento.|A sincronização colidiu com outro dispositivo. Tente de novo daqui a pouco.
+395|Synchroniser maintenant|Sincronizar ahora|Sincronizar agora
+396|Synchronisé.|Sincronizado.|Sincronizado.
+397|Salaire net selon les tranches du Nigeria Tax Act 2025.|Salario neto según los tramos del Nigeria Tax Act 2025.|Salário líquido segundo os escalões do Nigeria Tax Act 2025.
+398|Touchez une constante pour l'insérer (valeurs CODATA 2018)|Toque una constante para insertarla (valores CODATA 2018)|Toque numa constante para a inserir (valores CODATA 2018)
+399|Montant cible|Importe objetivo|Valor objetivo
+400|Taxe déjà incluse dans le montant|Impuesto ya incluido en el importe|Imposto já incluído no valor
+401|Part de taxe|Parte del impuesto|Parte do imposto
+402|Taux de taxe (%)|Tipo de impuesto (%)|Taxa de imposto (%)
+403|Revenu imposable / an|Renta imponible / año|Rendimento tributável / ano
+404|Température|Temperatura|Temperatura
+405|Conditions|Términos|Termos

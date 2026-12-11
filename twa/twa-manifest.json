@@ -1,0 +1,35 @@
+{
+  "packageId": "com.deevahdev.roughitout",
+  "host": "YOUR-DOMAIN.COM",
+  "name": "Rough It Out",
+  "launcherName": "Rough It Out",
+  "display": "standalone",
+  "themeColor": "#0f1013",
+  "navigationColor": "#0f1013",
+  "backgroundColor": "#0f1013",
+  "startUrl": "/index.html",
+  "iconUrl": "https://YOUR-DOMAIN.COM/icons/icon-512.png",
+  "maskableIconUrl": "https://YOUR-DOMAIN.COM/icons/icon-maskable-512.png",
+  "webManifestUrl": "https://YOUR-DOMAIN.COM/manifest.webmanifest",
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "enableNotifications": false,
+  "shortcuts": [
+    {
+      "name": "Solvers",
+      "short_name": "Solvers",
+      "url": "/index.html#solvers"
+    },
+    {
+      "name": "Ask AI",
+      "short_name": "Ask AI",
+      "url": "/index.html#ask"
+    }
+  ],
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "roughitout"
+  },
+  "fallbackType": "customtabs",
+  "minSdkVersion": 21
+}

@@ -1,0 +1,1 @@
+{"name":"roughitout-ai-server","version":"1.0.0","private":true,"description":"AI proxy for Rough It Out by Deevah Dev","main":"server.js","scripts":{"start":"node server.js","test":"node ../tests/server.test.js"},"engines":{"node":">=18"}}

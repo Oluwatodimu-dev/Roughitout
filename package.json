@@ -1,0 +1,20 @@
+{
+  "name": "rough-it-out",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rough It Out – calculator, solvers and AI help. By Deevah Dev.",
+  "scripts": {
+    "test": "node tests/test.js && node tests/maths.test.js && node tests/server.test.js && node tests/economics.test.js && node tests/sync.test.js && node tests/i18n.test.js && node tests/lint.js && node tests/preflight.test.js",
+    "test:browser": "python3 tests/ui_test.py && python3 tests/sync_ui_test.py && python3 tests/scan_accuracy.py && python3 tests/pwa_and_shots.py && python3 tests/contrast.py",
+    "smoke": "node scripts/smoke.js",
+    "preflight": "node scripts/preflight.js",
+    "lang": "node scripts/build-lang.js",
+    "test:deploy": "node tests/build.test.js && node tests/smoke.test.js",
+    "build": "node scripts/build.js",
+    "build:release": "RELEASE=1 node scripts/build.js",
+    "serve": "node scripts/serve.js",
+    "economics": "node scripts/economics.js",
+    "serve:dist": "node scripts/serve.js dist"
+  },
+  "engines": { "node": ">=18" }
+}

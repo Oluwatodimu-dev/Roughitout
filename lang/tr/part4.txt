@@ -1,0 +1,138 @@
+406|Cela ne ressemble pas à un code Pro. Il commence par RIO.|Eso no parece un código Pro. Empieza por RIO.|Isso não parece um código Pro. Começa por RIO.
+407|Ce fichier n'est pas une sauvegarde de Rough It Out.|Ese archivo no es una copia de seguridad de Rough It Out.|Esse ficheiro não é uma cópia de segurança do Rough It Out.
+408|Ce n'est pas un entier valide dans cette base|No es un entero válido en esa base|Não é um inteiro válido nessa base
+409|Impossible de lire cette photo. Essayez un JPG ou un PNG, ou reprenez la photo.|No se pudo leer esa foto. Pruebe con un JPG o PNG, o vuelva a tomar la foto.|Não foi possível ler essa foto. Tente um JPG ou PNG, ou tire a foto outra vez.
+410|Cette clé de récupération n'est pas valide. Elle comporte 26 lettres et chiffres.|Esa clave de recuperación no es válida. Tiene 26 letras y números.|Essa chave de recuperação não é válida. Tem 26 letras e números.
+411|Le service d'IA a renvoyé une réponse vide.|El servicio de IA envió una respuesta vacía.|O serviço de IA enviou uma resposta vazia.
+412|Le deuxième nombre n'est pas valide dans cette base|El segundo número no es válido en esa base|O segundo número não é válido nessa base
+413|Le vecteur nul n'a pas de direction|El vector nulo no tiene dirección|O vetor nulo não tem direção
+414|Ces points ne peuvent pas suivre cette courbe (utilisez plus de valeurs x, plus variées)|Estos puntos no se ajustan a esta curva (use más valores de x, y más variados)|Estes pontos não se ajustam a esta curva (use mais valores de x, e mais variados)
+415|Cette intégrale est trop difficile à évaluer avec précision. Essayez un intervalle plus petit ou évitez les sauts et les pics.|Esta integral es demasiado difícil de evaluar con precisión. Pruebe un rango menor o evite saltos y picos.|Este integral é demasiado difícil de calcular com precisão. Tente um intervalo menor ou evite saltos e picos.
+416|Cette matrice n'a pas d'inverse (son déterminant est 0)|Esta matriz no tiene inversa (su determinante es 0)|Esta matriz não tem inversa (o seu determinante é 0)
+417|Ce modèle ne peut pas utiliser x = 0|Este modelo no puede usar x = 0|Este modelo não pode usar x = 0
+418|Ce modèle exige que chaque x soit supérieur à 0|Este modelo exige que todo x sea mayor que 0|Este modelo exige que todo o x seja maior que 0
+419|Ce modèle exige que chaque y soit supérieur à 0|Este modelo exige que todo y sea mayor que 0|Este modelo exige que todo o y seja maior que 0
+420|Il faut une matrice carrée|Se necesita una matriz cuadrada|É necessária uma matriz quadrada
+421|Temps|Tiempo|Tempo
+422|Vers (code)|A (código)|Para (código)
+423|Taux du jour : 1 De = ? Vers|Tasa de hoy: 1 Desde = ? A|Taxa de hoje: 1 De = ? Para
+424|Total|Total|Total
+425|L'effectif total doit être compris entre 1 et 100 000|La frecuencia total debe estar entre 1 y 100 000|A frequência total deve estar entre 1 e 100 000
+426|Total des entrées − total des sorties|Total de entradas − total de salidas|Total de entradas − total de saídas
+427|Total des intérêts|Total de intereses|Total de juros
+428|Total avec pourboire|Total con propina|Total com gorjeta
+429|Total que vous versez|Total que usted aporta|Total que deposita
+430|Total que vous paierez|Total que pagará|Total que vai pagar
+431|Trace|Traza|Traço
+432|Trace de A|Traza de A|Traço de A
+433|Transposée de A|Transpuesta de A|Transposta de A
+434|Trajet et carburant|Viaje y combustible|Viagem e combustível
+435|Désactiver sur cet appareil|Desactivar en este dispositivo|Desativar neste dispositivo
+436|Activer la synchronisation|Activar la sincronización|Ativar a sincronização
+437|Type|Tipo|Tipo
+438|Saisissez d'abord une formule|Escriba primero una fórmula|Escreva primeiro uma fórmula
+439|Saisissez un problème ou ajoutez d'abord une photo.|Escriba un problema o añada primero una foto.|Escreva um problema ou adicione primeiro uma foto.
+440|Convertisseur d'unités (toutes)|Conversor de unidades (todas)|Conversor de unidades (todas)
+441|Vecteur unitaire de A|Vector unitario de A|Vetor unitário de A
+442|Modèle inconnu|Modelo desconocido|Modelo desconhecido
+443|Caractère non reconnu|Carácter no reconocido|Carácter não reconhecido
+444|Jusqu'à 4×4 est pris en charge|Se admite hasta 4×4|É suportado até 4×4
+445|Passer à Pro|Mejorar a Pro|Passar a Pro
+446|Importer une photo|Subir foto|Carregar foto
+447|Utilisez des codes de 3 lettres, comme USD et NGN|Use códigos de 3 letras, como USD y NGN|Use códigos de 3 letras, como USD e NGN
+448|TVA / taxe et remise|IVA / impuesto y descuento|IVA / imposto e desconto
+449|Perméabilité du vide|Permeabilidad del vacío|Permeabilidade do vácuo
+450|Permittivité du vide|Permitividad del vacío|Permitividade do vácuo
+451|Valeur|Valor|Valor
+452|Valeur x (ou effectif k)|Valor x (o cantidad k)|Valor x (ou quantidade k)
+453|Valeurs de f(x) sur un intervalle, comme TABLE de Casio.|Valores de f(x) en un rango, como TABLE de Casio.|Valores de f(x) num intervalo, como o TABLE da Casio.
+454|Vecteur A|Vector A|Vetor A
+455|Vecteur B|Vector B|Vetor B
+456|Vecteurs|Vectores|Vetores
+457|Verdict|Veredicto|Veredito
+458|Volume|Volumen|Volume
+459|Nous n'avons pas encore pu confirmer votre paiement. Votre code Pro vous sera envoyé ; ou réessayez dans une minute.|Aún no pudimos confirmar su pago. Su código Pro se le enviará; o inténtelo de nuevo en un minuto.|Ainda não conseguimos confirmar o seu pagamento. O seu código Pro ser-lhe-á enviado; ou tente de novo dentro de um minuto.
+460|Semaines|Semanas|Semanas
+461|Poids (kg)|Peso (kg)|Peso (kg)
+462|Ce que coûte un trajet ou le fonctionnement d'un groupe électrogène.|Lo que cuesta un viaje o hacer funcionar un generador.|Quanto custa uma viagem ou fazer funcionar um gerador.
+463|Nombre entier à décomposer|Número entero a factorizar|Número inteiro a fatorizar
+464|Calcul en cours…|Calculando…|A calcular…
+465|Rentable à ce taux|Vale la pena a esta tasa|Compensa a esta taxa
+466|Écrivez une seule équation, par exemple x^2 = 2|Escriba una sola ecuación, por ejemplo x^2 = 2|Escreva uma só equação, por exemplo x^2 = 2
+467|Taux d'intérêt annuel (%)|Tasa de interés anual (%)|Taxa de juro anual (%)
+468|Taux annuel (%)|Tasa anual (%)|Taxa anual (%)
+469|Loyer annuel payé (₦)|Alquiler anual pagado (₦)|Renda anual paga (₦)
+470|Rendement annuel (%)|Rendimiento anual (%)|Rendimento anual (%)
+471|Années|Años|Anos
+472|Les années doivent être supérieures à 0|Los años deben ser mayores que 0|Os anos devem ser maiores que 0
+473|Les années doivent être comprises entre 0 et 40|Los años deben estar entre 0 y 40|Os anos devem estar entre 0 e 40
+474|Années pour rembourser|Años para pagar|Anos para pagar
+475|Vous êtes hors ligne. La calculatrice et les outils fonctionnent toujours ; l'IA nécessite Internet.|Está sin conexión. La calculadora y los solucionadores siguen funcionando; la IA necesita Internet.|Está offline. A calculadora e as ferramentas continuam a funcionar; a IA precisa de Internet.
+476|Vos calculs apparaîtront ici.|Sus cálculos aparecerán aquí.|Os seus cálculos aparecerão aqui.
+477|Vos données sur cet appareil|Sus datos en este dispositivo|Os seus dados neste dispositivo
+478|Votre historique reste sur cet appareil, sauf si vous activez la synchronisation.|Su historial se queda en este dispositivo salvo que active la sincronización.|O seu histórico fica neste dispositivo, a menos que ative a sincronização.
+479|Votre problème|Su problema|O seu problema
+480|Votre problème et votre photo sont envoyés à ce serveur, qui interroge le modèle d'IA pour la réponse. Rien n'est conservé sur le serveur.|Su problema y su foto se envían a este servidor, que consulta al modelo de IA para obtener la respuesta. No se guarda nada en el servidor.|O seu problema e a sua foto são enviados para este servidor, que consulta o modelo de IA para obter a resposta. Nada é guardado no servidor.
+481|Votre clé de récupération. Notez-la ou conservez-la en lieu sûr :|Su clave de recuperación. Anótela o guárdela en un lugar seguro:|A sua chave de recuperação. Anote-a ou guarde-a num local seguro:
+482|a et b doivent être des entiers avec a ≤ b (jusqu'à 20 000 termes)|a y b deben ser enteros con a ≤ b (hasta 20 000 términos)|a e b devem ser inteiros com a ≤ b (até 20 000 termos)
+483|acre|acre|acre
+484|réponse incorrecte|respuesta incorrecta|resposta incorreta
+485|octet|byte|byte
+486|calorie|caloría|caloria
+487|carat|quilate|quilate
+488|code valable jusqu'au|código válido hasta|código válido até
+489|degré|grado|grau
+490|estimation|estimación|estimativa
+491|f(x de)|f(x desde)|f(x de)
+492|f(x) = (les angles suivent DEG/RAD/GRA)|f(x) = (los ángulos siguen DEG/RAD/GRA)|f(x) = (os ângulos seguem DEG/RAD/GRA)
+493|pied|pie|pé
+494|gallon (R.-U.)|galón (RU)|galão (RU)
+495|gallon (É.-U.)|galón (EE. UU.)|galão (EUA)
+496|grade|gradián|grado
+497|grain|grano|grão
+498|hectare|hectárea|hectare
+499|heure|hora|hora
+500|ch (mécanique)|hp (mecánico)|cv (mecânico)
+501|ch (métrique)|hp (métrico)|cv (métrico)
+502|pouce|pulgada|polegada
+503|joule|julio|joule
+504|nœud|nudo|nó
+505|année-lumière|año luz|ano-luz
+506|litre|litro|litro
+507|mille|milla|milha
+508|minute|minuto|minuto
+509|n et k doivent être des entiers et p compris entre 0 et 1|n y k deben ser enteros y p estar entre 0 y 1|n e k devem ser inteiros e p estar entre 0 e 1
+510|n pour z₁ⁿ et les racines n-ièmes (1 à 8)|n para z₁ⁿ y raíces n-ésimas (1 a 8)|n para z₁ⁿ e raízes de ordem n (1 a 8)
+511|n doit être un entier de 1 à 8|n debe ser un entero de 1 a 8|n deve ser um inteiro de 1 a 8
+512|nCr exige r ≤ n|nCr exige r ≤ n|nCr exige r ≤ n
+513|nPr exige r ≤ n|nPr exige r ≤ n|nPr exige r ≤ n
+514|mille marin|milla náutica|milha náutica
+515|newton|newton|newton
+516|impossible pour ce y|no es posible para este y|não é possível para este y
+517|once|onza|onça
+518|pinte (É.-U.)|pinta (EE. UU.)|pinta (EUA)
+519|livre|libra|libra
+520|quart (É.-U.)|cuarto de galón (EE. UU.)|quarto (EUA)
+521|questions restantes aujourd'hui|preguntas restantes hoy|perguntas restantes hoje
+522|radian|radián|radiano
+523|copie enregistrée|copia guardada|cópia guardada
+524|seconde|segundo|segundo
+525|stone|stone|stone
+526|c. à soupe (É.-U.)|cda. (EE. UU.)|col. de sopa (EUA)
+527|tonne|tonelada|tonelada
+528|tour|vuelta|volta
+529|watt|vatio|watt
+530|semaine|semana|semana
+531|x et y doivent avoir le même nombre de valeurs|x e y necesitan el mismo número de valores|x e y precisam do mesmo número de valores
+532|x de|x desde|x de
+533|« jusqu'à x » doit être supérieur à « de x »|«hasta x» debe ser mayor que «desde x»|«até x» deve ser maior que «de x»
+534|valeurs de x|valores de x|valores de x
+535|valeurs de y|valores de y|valores de y
+536|yard|yarda|jarda
+537|partie imaginaire de z₁|parte imaginaria de z₁|parte imaginária de z₁
+538|partie réelle de z₁|parte real de z₁|parte real de z₁
+539|partie imaginaire de z₂|parte imaginaria de z₂|parte imaginária de z₂
+540|partie réelle de z₂|parte real de z₂|parte real de z₂
+541|θ (degrés)|θ (grados)|θ (graus)
+542|λ doit être supérieur ou égal à 0 et k un entier|λ debe ser 0 o más y k un entero|λ deve ser 0 ou mais e k um inteiro
+543|← Tous les outils|← Todos los solucionadores|← Todas as ferramentas

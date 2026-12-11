@@ -1,0 +1,22 @@
+// "Am I ready to publish?"  Run:  SITE_URL=... API_URL=... CONTACT_EMAIL=... LEGAL_COUNTRY=... REFUND_POLICY=... node scripts/preflight.js
+// Checks everything a computer can check, then lists what only a person can do. Options: --quick (skip the long test suites), --no-pro (launch without payments)
+const { spawnSync } = require("child_process"), fs = require("fs"), os = require("os"), path = require("path"), root = path.resolve(__dirname, ".."), env = process.env, args = process.argv.slice(2);
+const quick = args.includes("--quick"), noPro = args.includes("--no-pro"); let blockers = 0; const todo = [];
+const line = (ok, msg) => { console.log((ok ? "  ✔ " : "  ✘ ") + msg); if (!ok) blockers++; };
+console.log("\nRough It Out: preflight\n\n1. Your settings");
+const need = [["SITE_URL", /^https:\/\/[^\s/]+/, "your real https address, for example https://roughitout.app"], ["CONTACT_EMAIL", /^[^\s@]+@[^\s@]+\.[^\s@]+$/, "an inbox you will read (shown on the legal pages and in Settings)"], ["LEGAL_COUNTRY", /.{3,}/, "the country whose law governs the Terms"], ["LOG_RETENTION_DAYS", /^\d{1,3}$/, "how many days your host keeps server logs, for example 30 (shown in the privacy policy)"], ["REFUND_POLICY", /.{15,}/, "one sentence, for example: Contact us within 7 days of buying if you have not used it."]];
+need.forEach(([k, re, hint]) => line(re.test(env[k] || "") && !/example\.com|\[/.test(env[k] || ""), k + (re.test(env[k] || "") && !/example\.com|\[/.test(env[k] || "") ? "" : "  → set " + k + " to " + hint)));
+const api = env.API_URL || "", pro = env.PRO_URL || "";
+if (!noPro) { line(/^https:\/\/[^\s/]+$/.test(api), "API_URL" + (/^https:\/\/[^\s/]+$/.test(api) ? "" : "  → deploy the server (DEPLOY.md step 1) and set API_URL, or run with --no-pro and leave Ask AI off")); line(/^https:\/\/\S+$/.test(pro), "PRO_URL" + (/^https:\/\/\S+$/.test(pro) ? "" : "  → your Paystack payment-page link, or run with --no-pro")); }
+else { console.log("  – launching without Pro (the Upgrade button will not appear)"); if (api) line(/^https:\/\/[^\s/]+$/.test(api), "API_URL looks right"); else console.log("  – no API_URL: Ask AI and private sync stay off"); }
+console.log("\n2. Release build");
+const out = fs.mkdtempSync(path.join(os.tmpdir(), "rio-preflight-")), b = spawnSync("node", ["scripts/build.js"], { cwd: root, encoding: "utf8", env: { ...env, RELEASE: "1", OUT_DIR: out, PRO_URL: noPro ? "" : pro } });
+line(b.status === 0, "release build " + (b.status === 0 ? "succeeds: " + (b.stdout.match(/Built .*?cache version \w+/) || [""])[0].replace(/^Built \S+ /, "") : "FAILED\n" + b.stdout.split("\n").filter(l => /ERROR|warning/.test(l)).map(l => "      " + l.trim()).join("\n")));
+if (b.status === 0) { const bad = []; (function walk(d) { fs.readdirSync(d).forEach(f => { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) return walk(p); if (/\.(html|js|json|webmanifest|txt|xml)$|_headers$/.test(f) && /\[CONTACT EMAIL\]|\[COUNTRY\/STATE\]|\[REFUND POLICY|\[LOG RETENTION|\{\{[A-Z_]+\}\}/.test(fs.readFileSync(p, "utf8"))) bad.push(path.relative(out, p)); }); })(out); line(!bad.length, "no unfinished placeholders in the site" + (bad.length ? ": " + bad.join(", ") : "")); }
+fs.rmSync(out, { recursive: true, force: true });
+console.log("\n3. Automatic tests" + (quick ? " (skipped with --quick)" : ""));
+if (!quick) [["math + solvers", "tests/test.js"], ["AI server, Pro, payments", "tests/server.test.js"], ["private sync", "tests/sync.test.js"], ["translations", "tests/i18n.test.js"], ["project health", "tests/lint.js"], ["money model", "tests/economics.test.js"], ["release build", "tests/build.test.js"], ["live-check script", "tests/smoke.test.js"]].forEach(([n, f]) => { const r = spawnSync("node", [f], { cwd: root, encoding: "utf8" }); line(r.status === 0, n + " " + (r.stdout.trim().split("\n").pop() || "")); });
+else console.log("  – run `npm test` and `python3 tests/ui_test.py` before you deploy");
+console.log("\n4. What only a person can do (see LAUNCH_CHECKLIST.md)");
+const list = fs.readFileSync(path.join(root, "LAUNCH_CHECKLIST.md"), "utf8").split("\n").filter(l => /^- \[ \]/.test(l)).map(l => l.replace(/^- \[ \] /, "")); list.slice(0, 40).forEach(l => console.log("  ☐ " + l));
+console.log("\n" + (blockers ? "NOT READY: " + blockers + " automatic check" + (blockers > 1 ? "s" : "") + " failed (marked ✘ above). Fix those first." : "Automatic checks all pass. " + list.length + " human steps remain above: that is the real launch list.") + "\n"); process.exit(blockers ? 1 : 0);

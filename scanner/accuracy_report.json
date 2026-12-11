@@ -1,0 +1,41 @@
+{
+ "images": 240,
+ "heldOutFonts": 14,
+ "byCondition": {
+  "clean": {
+   "exact": 0.967,
+   "char": 0.999
+  },
+  "tilt": {
+   "exact": 0.867,
+   "char": 0.989
+  },
+  "shadow": {
+   "exact": 0.9,
+   "char": 0.988
+  },
+  "lowres": {
+   "exact": 0.867,
+   "char": 0.978
+  },
+  "blur": {
+   "exact": 0.933,
+   "char": 0.985
+  },
+  "noise": {
+   "exact": 0.933,
+   "char": 0.995
+  },
+  "inverted": {
+   "exact": 0.933,
+   "char": 0.99
+  },
+  "photo": {
+   "exact": 0.6,
+   "char": 0.922
+  }
+ },
+ "overallExact": 0.875,
+ "overallChar": 0.981,
+ "msPerImage": 9
+}

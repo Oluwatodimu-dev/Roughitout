@@ -1,0 +1,136 @@
+0|« jusqu'à » doit être supérieur à « de »|«hasta» debe ser mayor que «desde»|"até" deve ser maior que "de"
+1|9 modèles, prévision dans les deux sens, plus x̄, ȳ, Σxy.|9 modelos, predicción en ambos sentidos, más x̄, ȳ, Σxy.|9 modelos, previsão nos dois sentidos, mais x̄, ȳ, Σxy.
+2|Plus de 90 unités : longueur, aire, volume, masse, temps, vitesse, pression, énergie…|Más de 90 unidades: longitud, área, volumen, masa, tiempo, velocidad, presión, energía…|Mais de 90 unidades: comprimento, área, volume, massa, tempo, velocidade, pressão, energia…
+3|A : B simplifié|A : B simplificado|A : B simplificado
+4|A et B doivent avoir la même taille|A y B deben tener el mismo tamaño|A e B devem ter o mesmo tamanho
+5|Une nouvelle version est disponible.|Hay una nueva versión disponible.|Há uma nova versão disponível.
+6|Un repère de dépistage, pas un diagnostic|Una guía orientativa, no un diagnóstico|Um guia de triagem, não um diagnóstico
+7|A puissance n|A elevada a n|A elevada a n
+8|Une grille 5 × 15 avec des formules comme =A1*2 et =SUM(A1:A5).|Una cuadrícula de 5 × 15 con fórmulas como =A1*2 y =SUM(A1:A5).|Uma grelha de 5 × 15 com fórmulas como =A1*2 e =SUM(A1:A5).
+9|L'IA peut se tromper. Vérifiez les résultats importants. Ce n'est pas un conseil financier, fiscal, juridique ou médical.|La IA puede equivocarse. Verifique los resultados importantes. No es asesoramiento financiero, fiscal, legal ni médico.|A IA pode errar. Confira os resultados importantes. Não é aconselhamento financeiro, fiscal, jurídico ou médico.
+10|L'IA n'est pas encore connectée. Ajoutez l'adresse de votre serveur ci-dessous (voir server/README.md pour la configuration en 10 minutes).|La IA aún no está conectada. Añada la dirección de su servidor abajo (vea server/README.md para la configuración en 10 minutos).|A IA ainda não está conectada. Adicione o endereço do seu servidor abaixo (veja server/README.md para a configuração em 10 minutos).
+11|L'IA n'est pas encore connectée. Ajoutez l'adresse de votre serveur ci-dessous.|La IA aún no está conectada. Añada la dirección de su servidor abajo.|A IA ainda não está conectada. Adicione o endereço do seu servidor abaixo.
+12|Adresse du serveur IA|Dirección del servidor de IA|Endereço do servidor de IA
+13|À propos|Acerca de|Sobre
+14|Ajouter la taxe, retirer la taxe ou appliquer une remise.|Añadir impuesto, quitar impuesto o aplicar un descuento.|Adicionar imposto, remover imposto ou aplicar um desconto.
+15|Après remise|Después del descuento|Após o desconto
+16|Tous les résultats|Todos los resultados|Todos os resultados
+17|Toutes les valeurs de x sont identiques : aucune droite possible|Todos los valores de x son iguales: no se puede ajustar una recta|Todos os valores de x são iguais: não é possível ajustar uma reta
+18|Montant|Importe|Valor
+19|Montant déjà épargné|Importe ya ahorrado|Valor já poupado
+20|Montant hors taxe|Importe sin impuesto|Valor sem imposto
+21|Angle|Ángulo|Ângulo
+22|Angle entre|Ángulo entre|Ângulo entre
+23|Convertisseur d'angles|Conversor de ángulos|Conversor de ângulos
+24|Unité d'angle : degrés, radians, grades|Unidad de ángulo: grados, radianes, gradianes|Unidade de ângulo: graus, radianos, grados
+25|Mois approx.|Meses aprox.|Meses aprox.
+26|Aire|Área|Área
+27|Arithmétique, forme polaire, puissances et racines.|Aritmética, forma polar, potencias y raíces.|Aritmética, forma polar, potências e raízes.
+28|Unité de masse atomique|Unidad de masa atómica|Unidade de massa atómica
+29|Constante d'Avogadro|Constante de Avogadro|Constante de Avogadro
+30|B ne doit pas être le vecteur nul|B no debe ser el vector nulo|B não pode ser o vetor nulo
+31|IMC et poids santé|IMC y peso saludable|IMC e peso saudável
+32|Sauvegarde enregistrée. Elle n'inclut pas votre clé de synchronisation.|Copia guardada. No incluye su clave de sincronización.|Cópia guardada. Não inclui a sua chave de sincronização.
+33|Tranches : 0 % jusqu'à 800 000 ₦, 15 % jusqu'à 3 M ₦, 18 % jusqu'à 12 M ₦, 21 % jusqu'à 25 M ₦, 23 % jusqu'à 50 M ₦, 25 % au-delà. L'abattement loyer est le plus faible entre 20 % du loyer et 500 000 ₦ (l'ancien abattement global n'existe plus). Un salaire égal ou inférieur au salaire minimum est exonéré. La retraite se calcule sur salaire de base + logement + transport, pas sur le brut total. Les règles NHF/NHIS varient selon les sources : saisissez les montants de votre fiche de paie. Règles vérifiées en novembre 2026 auprès de sources secondaires : confirmez auprès de votre service des impôts d'État ou du Nigeria Revenue Service.|Tramos: 0 % hasta 800 000 ₦, 15 % hasta 3 M ₦, 18 % hasta 12 M ₦, 21 % hasta 25 M ₦, 23 % hasta 50 M ₦, 25 % por encima. La desgravación por alquiler es la menor entre el 20 % del alquiler y 500 000 ₦ (la antigua desgravación global ya no existe). El salario igual o inferior al mínimo está exento. La pensión se calcula sobre salario base + vivienda + transporte, no sobre el bruto total. Las reglas NHF/NHIS difieren según las fuentes: introduzca los importes de su nómina. Reglas verificadas en noviembre de 2026 en fuentes secundarias: confirme con su Servicio de Impuestos Estatal o el Nigeria Revenue Service.|Escalões: 0% até 800 000 ₦, 15% até 3 M ₦, 18% até 12 M ₦, 21% até 25 M ₦, 23% até 50 M ₦, 25% acima. O abatimento de renda é o menor entre 20% da renda e 500 000 ₦ (o antigo abatimento global já não existe). Salário igual ou inferior ao mínimo está isento. A pensão usa salário-base + habitação + transporte, não o bruto total. As regras de NHF/NHIS variam conforme as fontes: introduza os valores do seu recibo de vencimento. Regras verificadas em novembro de 2026 em fontes secundárias: confirme com o seu Serviço de Impostos Estadual ou o Nigeria Revenue Service.
+34|Les langues bêta ont été traduites sans relecture par des locuteurs natifs. Dites-nous quoi corriger. Ce qui n'est pas encore traduit reste en anglais.|Los idiomas beta se tradujeron sin revisión de hablantes nativos. Díganos qué corregir. Lo que aún no está traducido se muestra en inglés.|Os idiomas beta foram traduzidos sem revisão de falantes nativos. Diga-nos o que corrigir. O que ainda não está traduzido aparece em inglês.
+35|Total de l'addition|Total de la cuenta|Total da conta
+36|Binaire|Binario|Binário
+37|Binaire, octal, décimal et hexadécimal pour les développeurs.|Binario, octal, decimal y hexadecimal para desarrolladores.|Binário, octal, decimal e hexadecimal para programadores.
+38|Binomiale|Binomial|Binomial
+39|Indice de masse corporelle à partir du poids et de la taille.|Índice de masa corporal a partir del peso y la estatura.|Índice de massa corporal a partir do peso e da altura.
+40|Rayon de Bohr|Radio de Bohr|Raio de Bohr
+41|Constante de Boltzmann|Constante de Boltzmann|Constante de Boltzmann
+42|Les deux vecteurs doivent avoir le même nombre de valeurs|Ambos vectores necesitan el mismo número de valores|Ambos os vetores precisam do mesmo número de valores
+43|Chiffre d'affaires au seuil de rentabilité|Ingresos en el punto de equilibrio|Receita no ponto de equilíbrio
+44|Unités au seuil de rentabilité|Unidades en el punto de equilibrio|Unidades no ponto de equilíbrio
+45|Créé par|Creado por|Criado por
+46|Calculatrice|Calculadora|Calculadora
+47|Calcul différentiel et intégral|Cálculo|Cálculo
+48|Calcul et graphiques|Cálculo y gráficos|Cálculo e gráficos
+49|Division par zéro impossible|No se puede dividir entre cero|Não é possível dividir por zero
+50|Division par zéro impossible : renseignez les trois autres nombres|No se puede dividir entre cero: rellene los otros tres números|Não é possível dividir por zero: preencha os outros três números
+51|Flux de trésorerie : VAN et TRI|Flujo de caja: VAN y TIR|Fluxo de caixa: VAL e TIR
+52|Flux de trésorerie : commencez par l'argent investi (négatif), puis chaque période|Flujos de caja: empiece por el dinero invertido (negativo) y luego cada periodo|Fluxos de caixa: comece pelo dinheiro investido (negativo) e depois cada período
+53|Conversions Pol( et Rec( de Casio.|Conversiones Pol( y Rec( de Casio.|Conversões Pol( e Rec( da Casio.
+54|Catégories|Categorías|Categorias
+55|Catégorie|Categoría|Categoria
+56|Variation|Cambio|Variação
+57|Copie cloud supprimée.|Copia en la nube eliminada.|Cópia na nuvem eliminada.
+58|Les données cloud sont endommagées.|Los datos de la nube están dañados.|Os dados da nuvem estão danificados.
+59|Coefficients, puissance la plus élevée en premier|Coeficientes, de mayor a menor potencia|Coeficientes, da maior para a menor potência
+60|Le nombre de colonnes de A doit égaler le nombre de lignes de B|Las columnas de A deben ser igual a las filas de B|As colunas de A devem ser iguais às linhas de B
+61|Nombres complexes|Números complejos|Números complexos
+62|Croissance composée avec versements mensuels.|Crecimiento compuesto con aportes mensuales.|Crescimento composto com depósitos mensais.
+63|Conjugué de z₁|Conjugado de z₁|Conjugado de z₁
+64|Const|Const|Const
+65|Conversion|Conversión|Conversão
+66|Convertir|Convertir|Converter
+67|Convertit avec le taux saisi. Fonctionne hors ligne.|Convierte con la tasa que escriba. Funciona sin conexión.|Converte com a taxa que introduzir. Funciona offline.
+68|Copié|Copiado|Copiado
+69|Copier|Copiar|Copiar
+70|Copier la réponse|Copiar la respuesta|Copiar a resposta
+71|Copier les résultats|Copiar los resultados|Copiar os resultados
+72|Coût|Coste|Custo
+73|Coût par unité|Coste por unidad|Custo por unidade
+74|Impossible de tracer. Écrivez avec x, par exemple x^2-4|No se pudo trazar. Escríbalo con x, por ejemplo x^2-4|Não foi possível traçar. Escreva com x, por exemplo x^2-4
+75|Impossible d'atteindre le service de taux. Saisissez un taux vous-même.|No se pudo conectar con el servicio de tasas. Escriba una tasa usted mismo.|Não foi possível contactar o serviço de taxas. Introduza uma taxa você mesmo.
+76|Impossible de déverrouiller les données cloud. La clé de récupération est peut-être incorrecte, ou les données ont été modifiées.|No se pudieron desbloquear los datos de la nube. La clave de recuperación puede ser incorrecta o los datos fueron modificados.|Não foi possível desbloquear os dados da nuvem. A chave de recuperação pode estar errada, ou os dados foram alterados.
+77|Effectif n|Cantidad n|Quantidade n
+78|Cubique  y = a + bx + cx² + dx³|Cúbico  y = a + bx + cx² + dx³|Cúbico  y = a + bx + cx² + dx³
+79|Convertisseur de devises|Conversor de divisas|Conversor de moedas
+80|Vie quotidienne|Vida diaria|Vida quotidiana
+81|Taux quotidiens, pas pour le trading.|Tasas diarias, no apto para operar en mercados.|Taxas diárias, não para negociação.
+82|Données|Datos|Dados
+83|Données (virgules, espaces ou retours à la ligne)|Datos (comas, espacios o saltos de línea)|Dados (vírgulas, espaços ou novas linhas)
+84|Jours|Días|Dias
+85|Jours entre deux dates|Días entre fechas|Dias entre datas
+86|Échéances, durées de prêt, grossesse, contrats.|Plazos, duración de préstamos, embarazo, contratos.|Prazos, duração de empréstimos, gravidez, contratos.
+87|Décimal|Decimal|Decimal
+88|Degrés décimaux|Grados decimales|Graus decimais
+89|Degrés|Grados|Graus
+90|Les degrés jusqu'à 4 sont pris en charge|Se admiten grados hasta 4|São suportados graus até 4
+91|Degrés ° ′ ″|Grados ° ′ ″|Graus ° ′ ″
+92|Degrés, minutes, secondes, radians et grades.|Grados, minutos, segundos, radianes y gradianes.|Graus, minutos, segundos, radianos e grados.
+93|Supprimer ma copie cloud|Eliminar mi copia en la nube|Eliminar a minha cópia na nuvem
+94|Supprimer la copie cloud chiffrée ? Chaque appareil garde ses propres données.|¿Eliminar la copia cifrada en la nube? Cada dispositivo conserva sus datos.|Eliminar a cópia cifrada na nuvem? Cada dispositivo mantém os seus dados.
+95|Amortissement|Depreciación|Depreciação
+96|Dérivée f′(a)|Derivada f′(a)|Derivada f′(a)
+97|Det, inverse, rang, puissance, RREF, valeurs propres, A×B.|Det, inversa, rango, potencia, RREF, valores propios, A×B.|Det, inversa, característica, potência, RREF, valores próprios, A×B.
+98|Déterminant|Determinante|Determinante
+99|Déterminant de A|Determinante de A|Determinante de A
+100|Différence|Diferencia|Diferença
+101|Sens|Dirección|Direção
+102|Remise (%)|Descuento (%)|Desconto (%)
+103|Taux d'actualisation (%)|Tasa de descuento (%)|Taxa de desconto (%)
+104|Discriminant|Discriminante|Discriminante
+105|Fermer|Cerrar|Fechar
+106|Format d'affichage|Formato de pantalla|Formato de exibição
+107|Distance (km) ou heures|Distancia (km) u horas|Distância (km) ou horas
+108|Distance par litre (ou litres par heure : utilisez 1)|Distancia por litro (o litros por hora: use 1)|Distância por litro (ou litros por hora: use 1)
+109|Distributions|Distribuciones|Distribuições
+110|Dividende|Dividendo|Dividendo
+111|Le dividende et le diviseur doivent être des nombres entiers|El dividendo y el divisor deben ser números enteros|O dividendo e o divisor devem ser números inteiros
+112|Diviseur|Divisor|Divisor
+113|Produit scalaire, produit vectoriel, longueur, angle, vecteur unitaire, projection.|Producto escalar, vectorial, longitud, ángulo, vector unitario, proyección.|Produto escalar, vetorial, comprimento, ângulo, vetor unitário, projeção.
+114|Amortissement dégressif double|Saldo doblemente decreciente|Saldo duplamente decrescente
+115|Télécharger|Descargar|Transferir
+116|Tracez n'importe quelle formule en x, comme x^2-4 ou sin(x).|Dibuje cualquier fórmula en x, como x^2-4 o sin(x).|Desenhe qualquer fórmula em x, como x^2-4 ou sin(x).
+117|Part de chacun|Cada persona paga|Cada pessoa paga
+118|Taux d'imposition effectif|Tipo impositivo efectivo|Taxa de imposto efetiva
+119|L'efficacité doit être supérieure à 0|La eficiencia debe ser mayor que 0|A eficiência deve ser maior que 0
+120|Les valeurs propres sont prises en charge pour les matrices 2×2 et 3×3|Los valores propios se admiten para matrices 2×2 y 3×3|Os valores próprios são suportados para matrizes 2×2 e 3×3
+121|Valeurs propres de A (2×2, 3×3)|Valores propios de A (2×2, 3×3)|Valores próprios de A (2×2, 3×3)
+122|Masse de l'électron|Masa del electrón|Massa do eletrão
+123|Charge élémentaire|Carga elemental|Carga elementar
+124|Cotisation retraite du salarié (% du salaire retenu)|Pensión del empleado (% del salario computable)|Pensão do trabalhador (% do salário considerado)
+125|Énergie|Energía|Energia
+126|Préfixes d'ingénierie : tapez 5 puis k pour obtenir 5 × 10³|Prefijos de ingeniería: escriba 5 y luego k para obtener 5 × 10³|Prefixos de engenharia: escreva 5 e depois k para obter 5 × 10³
+127|Saisissez un taux actuel de votre banque ou de la banque centrale. Rough It Out ne récupère pas les taux en direct.|Introduzca una tasa actual de su banco o del banco central. Rough It Out no obtiene tasas en vivo.|Introduza uma taxa atual do seu banco ou do banco central. O Rough It Out não obtém taxas em direto.
+128|Saisissez d'abord un nombre valide|Introduzca primero un número válido|Introduza primeiro um número válido
+129|Saisissez un nombre entier de 2 à 1 000 000 000 000|Introduzca un número entero de 2 a 1 000 000 000 000|Introduza um número inteiro de 2 a 1 000 000 000 000
+130|Saisissez une équation de degré 1 à 4|Introduzca una ecuación de grado 1 a 4|Introduza uma equação de grau 1 a 4
+131|Saisissez au moins deux flux de trésorerie|Introduzca al menos dos flujos de caja|Introduza pelo menos dois fluxos de caixa
+132|Saisissez des montants positifs (retraite de 0 à 100 %)|Introduzca importes positivos (pensión de 0 a 100 %)|Introduza valores positivos (pensão de 0 a 100%)
+133|Saisissez des nombres positifs|Introduzca números positivos|Introduza números positivos
+134|Saisissez les coefficients d'une équation de degré 1 à 4|Introduzca los coeficientes de una ecuación de grado 1 a 4|Introduza os coeficientes de uma equação de grau 1 a 4
+135|Équation en x|Ecuación en x|Equação em x
